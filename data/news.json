@@ -1,5 +1,379 @@
 [
   {
+    "headline": "미국 캘리포니아주가 구글 웨이모 자율주행 택시의 고속도로 운행 금지했다 : 공사장 무단 진입하고 교통 통제 무시하기도",
+    "summary": "미국 캘리포니아주가 구글 웨이모 자율주행 택시의 고속도로 운행 금지했다 : 공사장 무단 진입하고 교통 통제 무시하기도  허프포스트코리아",
+    "source": "허프포스트코리아",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vVHowT1d2Y0xzM3cwdlJYUmg3QjFtbVJxRDZyQ0pDS055YnRMQUYtMVlaaWZXZ3otRi1NX0h0R0x4Y1l3QzlNMzFzZDdlVTRHQ2JfVDJmdw?oc=5",
+    "published_at": "2026-11-18T08:00:00+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "울산 자율주행 정부 평가 한 단계 상승…1150억 규모 실증사업 도전 - 울산매일",
+    "summary": "울산 자율주행 정부 평가 한 단계 상승…1150억 규모 실증사업 도전  울산매일 - 울산최초, 최고의 조간신문",
+    "source": "울산매일 - 울산최초, 최고의 조간신문",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPd2hKTFFEenNBQ3BveThOQ0xaNXJoaWdtTmhsbEc5LXpzMC1SSlQ2QkdaS1N0TklCZHRBN21leUU1RDBSTVRZZ243Y3dEUlUyT19sMWZ5MWRiT2pPUmZvUjhaV3FNTk1LRXfSAW5BVV95cUxPRHNWb3JxQTkyUG5rMDFzUG5VUkpQQ2p3RmtYd3NzMlNrUnphc2R0UlM2Z25QY0ZjYU5fdGczeUtCQ2lzSVlodUl0bDhBTWZQTFNRREtBVklXMnljMHA3Yzc3SzZZbmxaV1FzenJkQQ?oc=5",
+    "published_at": "2026-11-29T07:28:47+00:00",
+    "tags": [
+      "정책"
+    ]
+  },
+  {
+    "headline": "광주 자율주행 '1호차' 30일 도로 투입…연말 120대 앞두고 '허가 인력'부터 늘려",
+    "summary": "광주 자율주행 '1호차' 30일 도로 투입…연말 120대 앞두고 '허가 인력'부터 늘려  조달경제신문",
+    "source": "조달경제신문",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nNWh4NlJjWHgwenNqeEtPeU1xVUF1emgxUUdadS0yNUVWbTRPODdtdDd6MHZpSkRJQ0dSMkMwVjh1dlFQOE85dnN1QnBuTktsVWNNbVlMTFg2bDZiOUl5Wm9PYUc3MEdSNlozUHV3?oc=5",
+    "published_at": "2026-11-29T19:48:09+00:00",
+    "tags": [
+      "정책"
+    ]
+  },
+  {
+    "headline": "광주 자율주행 실증 ‘1호 차량’ 투입…연말 120대 운행 시작",
+    "summary": "광주 자율주행 실증 ‘1호 차량’ 투입…연말 120대 운행 시작  www.newfilenews.com",
+    "source": "www.newfilenews.com",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aVmtrcWdsRTBJUWxKSnpMakFLSXQ0LUxkSmcxN25MWW1BRDJzQllPWVJkVHRvYWMxLVdnQWFROTFaNXpSeEZEcnN1Q1p4OFR2N0RzNzRTb28wbGIwaUJXVjZXbm1HS3Z6Ty05dnNn?oc=5",
+    "published_at": "2026-11-29T16:17:31+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "국토교통부`광주 자율주행 실증도시` , 30일 `1호 차량` 실제 도로 달린다",
+    "summary": "국토교통부`광주 자율주행 실증도시` , 30일 `1호 차량` 실제 도로 달린다  뉴스체인지",
+    "source": "뉴스체인지",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43VzJETzRwcm9fUGNLckhxb3c0Y3ZmX1puMXluWi1PTTN6TVJlY1RmVUY4SkR3VTZpRWlUSUlhZzlIY0xrSWVUUFJKMA?oc=5",
+    "published_at": "2026-11-29T06:01:00+00:00",
+    "tags": [
+      "정책"
+    ]
+  },
+  {
+    "headline": "광주 자율주행 실증도시 '1호 차량' 현장 실증 돌입... 내년 5~6개 도시로 확대",
+    "summary": "광주 자율주행 실증도시 '1호 차량' 현장 실증 돌입... 내년 5~6개 도시로 확대  도농라이프타임즈",
+    "source": "도농라이프타임즈",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IUnB3b2ZFWGM0N0hZMkU5bm1KZFhRQlQ0WThHTlcwTXlFWndRRFd2SURvMWVDbXdxWHFkaTRDa0pEWTE2SUt5VHVjNktUcTRmQWVmcjhPTkhwRDlHZFVENTFKdmhocFFub2oySQ?oc=5",
+    "published_at": "2026-11-29T02:05:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "광주 자율주행 실증도시 본격 가동…2027년 전국 3천대 확대",
+    "summary": "광주 자율주행 실증도시 본격 가동…2027년 전국 3천대 확대  포쓰저널",
+    "source": "포쓰저널",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81OXVwTlg1dGdPSGJadUpPNU5sdU5lMzJpRm9QeGhsVnVwSzFkYkxyeWw0Y09SZDJfcmdvSWN1YVloX054Q3VjZUJKSlBiWTJzdnIyRVZjTEZJUmJHZWlsZTBURmQ?oc=5",
+    "published_at": "2026-11-29T07:15:31+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "KGM, 강남 자율주행 로보택시 서비스 확대",
+    "summary": "KGM, 강남 자율주행 로보택시 서비스 확대  한스경제",
+    "source": "한스경제",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90cFRYbXNsYml5RVFtQzJrOVhLN19ZY2M0c2VyOEZ0Vm5tcVpjUjJabV9FOUVtZlZnQldfblVDRU5TNVlFZl9NY1pmaW5aMl9KbFFPRjhvR0tGU2RkMS1KUE1kaHQ3QjR6Wlk00gFvQVVfeXFMTi1GYk1rRzYzeGVMS0w3ODU3MTlDalZpZWwwV0RaQ0NTVjNIcV94ZlJGaVBlbW1aVDlPX3RrdTZhaXJmRHBmdFUxakZBU2tmSzBMTDhHRmF4bUtIR1NsRU5INldON2FLMEZ4NldFa3I0?oc=5",
+    "published_at": "2026-09-02T07:00:00+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "서울시, 강남 심야 자율주행택시 19대로 확대",
+    "summary": "서울시, 강남 심야 자율주행택시 19대로 확대  서울특별시 미디어재단 TBS",
+    "source": "서울특별시 미디어재단 TBS",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oc0ZmNnVVWGlNSkgzbWNUQlltQUc1dWJNLXZwNDhtZkczdFFxMHIwVE9zd1hWYTQ4TndXNEJUNy1mQzA0UWFSRlJsVXl4UjFnd2VSRzlYeFRHbEF0T0dvb3c5QlhjT0lhYXhFZ3Z6M1JsZDQ?oc=5",
+    "published_at": "2026-08-19T07:00:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "내포, 운전석 없는 자율주행 심야버스 시승식 개최",
+    "summary": "내포, 운전석 없는 자율주행 심야버스 시승식 개최  mediadj.kr",
+    "source": "mediadj.kr",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sRW5KcVVLd0Y1S1BIQUlhdXhfbEJlREpkdURUTkNuTXlQTzh4M3lDdDd5ZjQxelRPdXliYWk2ZEw2RVJEeDdCUHF6R0lCM2YwejU5dVliQ2V4WDU3LUtpODlxTQ?oc=5",
+    "published_at": "2026-11-02T08:00:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "내포신도시, 운전석 없는 자율주행 심야버스 무료 운행",
+    "summary": "내포신도시, 운전석 없는 자율주행 심야버스 무료 운행  한국시민기자협회 뉴스포털1",
+    "source": "한국시민기자협회 뉴스포털1",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5McEttMnljaVVIV0EzdGVoSWxuMTNHZUxYWklQMDBLYzV2QW9Vbm5OeU5JTXNKYUtiLXRyN1ZxNngwQmtncWYtTWpRSXJIX3RMVkFTRUQ5WVZjeFlsZm9zSk5ETWFkOXZXblljdnZkZUZaa1nSAXdBVV95cUxOaW12cTB1cHhTN0RTNmtVdTdsUHRuaEdZQUwwaG5mQnFSWHBEVUdBcHZmZ3lxbks2OFVIWUxuaGQ2RmFNUkVfQm9yRDFqeDNVZUJwQ0pQYzNFb01FR3FubTMyVy1NVFY2Um5mWllheVNCd1ROTmcxSQ?oc=5",
+    "published_at": "2026-10-29T07:00:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차, 쏘카·에이펙스모빌리티와 자율주행 생태계 조성",
+    "summary": "현대차, 쏘카·에이펙스모빌리티와 자율주행 생태계 조성  BBS 불교방송",
+    "source": "BBS 불교방송",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZV1MzaXhTX0xaZHhyODB1STUzNFEzck9vZmt2aDBpNjFvR1EzbXh4VDZONnhjNFQ4TGJNN1R5anUyRXZQb2FOcWhQQ1JESzdqU3h3ai1RZGFvcDZaSkhtT1dPbTRBN3h4Wnlj?oc=5",
+    "published_at": "2026-11-13T08:00:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "쏘카 (SOCAR)",
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "“지구 883바퀴 거리” 현대차그룹, 美 주행시험 3540만km 돌파",
+    "summary": "“지구 883바퀴 거리” 현대차그룹, 美 주행시험 3540만km 돌파  ER 이코노믹리뷰",
+    "source": "ER 이코노믹리뷰",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xUG1xcDMyWVUzM0t1Tnhsc05hQmNhSjZTc2RwZFdoUV9BeEJsekZ0bGRvNFRjTUp4SVcta0xUMDNCOU5kSW5GdDNFWXloSkF3SWIzeDBXQktNNlJXYkRZeFh6THU3cGQyaXpnRQ?oc=5",
+    "published_at": "2026-11-29T07:37:59+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "FSD V15 본 현대차 직원들 \"기술 격차 10년 이상\"",
+    "summary": "FSD V15 본 현대차 직원들 \"기술 격차 10년 이상\"  자본시장뉴스",
+    "source": "자본시장뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2cjZFWUE3cExjc2w4UmU2OFZhTGZMY2V4a2I3dXN1dERIU3oyOWZmcmZUNVVCUVlSTElhSUlCQWk4bzAycUJhVXNCRnZqZ0lHT3VmYzRHd3R2Zm9rTEk1Z096QlRLams?oc=5",
+    "published_at": "2026-11-29T06:52:11+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차그룹, 美 주행시험 누적 3천540만km 돌파…품질 검증 역량 입증",
+    "summary": "현대차그룹, 美 주행시험 누적 3천540만km 돌파…품질 검증 역량 입증  파이낸셜신문",
+    "source": "파이낸셜신문",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tY1lFeHV6VU5zWEVoUURYYTgwMmx4T3FTemNTOXlFQ3dlMThHVmZ5UklKSXUyNENxalRLVUF2U1J1UTdSUUR6eVJoSnE4RS1jcVVpSUVBdzRVLWl5czFNSzhCQl85MXBBMmgw?oc=5",
+    "published_at": "2026-11-29T09:13:37+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "지구 883바퀴 달린 현대차그룹…美 3000만대 판매 이끈 '품질 경영'",
+    "summary": "지구 883바퀴 달린 현대차그룹…美 3000만대 판매 이끈 '품질 경영'  파이낸셜뉴스",
+    "source": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SYk1DaC1UWWQxSkNUVWZ6MzdnMUFnQlRmOWd6b2JlTmV2cjlVRWNGMEdhTzY1WGE1U2dBTW13c2I4SkNmVU9rdmNfTWZwbndBUEV3bVV4c1dpQQ?oc=5",
+    "published_at": "2026-11-29T01:09:27+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차그룹, 美 주행시험 누적 3540만km 돌파… 미래차 품질 경쟁력 강화",
+    "summary": "현대차그룹, 美 주행시험 누적 3540만km 돌파… 미래차 품질 경쟁력 강화  비즈트리뷴",
+    "source": "비즈트리뷴",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NVEpCRzYxN3VSb21LVzNWUnZOR25ycGhCdF80UV9JNFRFZ05VOGVMUElpajVXdTY5dW1waGFENjFYREZESE1tWFRIeFhGYkc0QnVGX2o3VEJCRno0T0ZWTzREQjNSOWM3SUdhd3hRcDE?oc=5",
+    "published_at": "2026-11-29T10:03:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차 美 시험장, 2005년부터 3540만㎞ 넘게 달렸다",
+    "summary": "현대차 美 시험장, 2005년부터 3540만㎞ 넘게 달렸다  자본시장뉴스",
+    "source": "자본시장뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TOVFXcDQxR0pkcEpaaG02RGM3UjRRSHNZZUhDZmxuaHhoTUVvaUp6bzZQU2xvSVdFaXJwY3RpVTNFd0pNS19tVzJDWjNwczVTN1BkOVE3M0ZTbXdsVjVGQndnOGRWWUk?oc=5",
+    "published_at": "2026-11-29T01:30:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차그룹, 美 주행시험장 누적 시험거리 3540만km…10월 '시험장' 관심도 전년比 급등",
+    "summary": "현대차그룹, 美 주행시험장 누적 시험거리 3540만km…10월 '시험장' 관심도 전년比 급등  빅데이터뉴스",
+    "source": "빅데이터뉴스",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VMHdhdWcwUzlEeU9fTjJpd0xzQldYdFUxTVJMTmhfemd0Mlo5VGNBN3BrbUNDWW8yUl9PTmVlUXp6cGtyUXYtS3RDRHg5QlZZUzJHT1pnd3gwTlVJd2lWZUVCZHpwNWhORTZuMDVnWVpLRjFQMW1QYURDa28?oc=5",
+    "published_at": "2026-11-29T04:16:22+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차그룹 美 주행시험장 누적 테스트 3540만㎞…국가간선도로 100배",
+    "summary": "현대차그룹 美 주행시험장 누적 테스트 3540만㎞…국가간선도로 100배  아시아경제",
+    "source": "아시아경제",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjWUxhWDdxR2dSMTg1Y2xEYi00OXF3OHRwd09aZE40OE5PZEhSUVdvVWRzS3lDU3BoWWlleTFiMWR0SVd3WTNJREptTG5YZ2hSZ0hfbjlmLXVmTE0wYWF3Qg?oc=5",
+    "published_at": "2026-11-29T00:16:09+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "광주 도심 달리는 자율주행차, 첫 실증차량 투입… 내년 1월까지 200대",
+    "summary": "광주 도심 달리는 자율주행차, 첫 실증차량 투입… 내년 1월까지 200대  한국일보",
+    "source": "한국일보",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jM3M2R29YT1BsbXlHWk51ZFg5XzZPVzFhOENmNUtHUWY2VzZhb1hhSzJlUi1OLXpGRDM5b0NPNkpWZ2xCTHZfRkZXSlFIZEFhYTk0YU8ydF9zQ0JSTjNnN3lsaGxPMlloOTJNYVpB0gFzQVVfeXFMTVVJN2JvQjE1M1lRazg4YW1WNlltNktONVltTjNabmM0WEpQa3RyVFpETzVhU0x4VG91Tk5tVjVidFItenFkcUhNTGxleE93QXQ2T2VtZWVicXhYOFRhSVZ3ek05YklMQ21Ib3dIWmNuUEpzSQ?oc=5",
+    "published_at": "2026-11-29T02:12:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "현대차그룹, 미 모하비 사막서 3540만㎞ 달렸다…지구 883바퀴",
+    "summary": "현대차그룹, 미 모하비 사막서 3540만㎞ 달렸다…지구 883바퀴  신아일보",
+    "source": "신아일보",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLRmp6RExQUU5zS1RFMG5PTzh2R05LRUxwOG1RV00ydGRET1RpQ2xqTDhBb2VwajA2TkVPME1XYXhsVHZpNWJUZ2ttSTA3Rmhmek5Ob0puR0UxSHFIRVRKcmtWV004VWF3cFg1cVpBRlY?oc=5",
+    "published_at": "2026-11-29T00:17:23+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차그룹, 美 주행시험장 품질테스트 거리 누적 3540만㎞ 돌파 … 글로벌 품질 경쟁력 뒷받침",
+    "summary": "현대차그룹, 美 주행시험장 품질테스트 거리 누적 3540만㎞ 돌파 … 글로벌 품질 경쟁력 뒷받침  워크투데이",
+    "source": "워크투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rMm9pNlFoYUtQUXZSM3otQldnVEgtQnV4MlRETlRTNWNrQnIzT2FiTm9RSi1VbHNHXzRyclRScm1UUFJRUzJGeE1XbmNUMWRqT2tobnZQLWhKd2N3OEsxZC1XckJESXJQRFJVWA?oc=5",
+    "published_at": "2026-11-29T01:53:04+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "광주서 자율주행차 200대 달린다…내년 전국 3000대로 확대",
+    "summary": "광주서 자율주행차 200대 달린다…내년 전국 3000대로 확대  파이낸셜뉴스",
+    "source": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95d0F6d3l5cHROZ3pZcnNWekNSSDJKVWtnUENtaHhfd0stZG9lNGQ0TXJWV25rU2h1djB1LVJsdXluZ2NJOHZuNU1jQW1KYTJVODdDUVJfVE9FQQ?oc=5",
+    "published_at": "2026-11-27T08:00:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "퓨처링크, 복잡한 서울 강남 지역서 레벨4 자율주행 4만km 무사고 돌파",
+    "summary": "퓨처링크, 복잡한 서울 강남 지역서 레벨4 자율주행 4만km 무사고 돌파  서울경제TV",
+    "source": "서울경제TV",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kUUg0NG04MURLTHM3RWNEUGNUcEJxazlrYkpWcklCeEp5eXgtQUFlbFRRTzVvY3REQ0dvbGVvQ0RycDhnTUI5WDVUMTdmUWRaVEFEdmV5M3NuclFUdmMyVmJxN3otRmxyMEdr?oc=5",
+    "published_at": "2025-12-23T08:00:00+00:00",
+    "tags": [
+      "사고"
+    ],
+    "companies": [
+      "포니링크"
+    ]
+  },
+  {
+    "headline": "광주 도심에 자율주행 '1호차' 달린다…연말까지 120대 투입",
+    "summary": "광주 도심에 자율주행 '1호차' 달린다…연말까지 120대 투입  파이낸셜뉴스",
+    "source": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xNnd1T1B1MXQtMUNybVh2VzJiemI1WlVBU3M5clg3UVcxaXpZQ01fUUZtM2JNdDhIV3cxVE44ckVKdHpad2JrRWdKeml2UFd1RFdVTl95NmpEdw?oc=5",
+    "published_at": "2026-11-27T08:15:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "카카오모빌리티, 자율주행 차량 스타트업 '오토노머스에이투지'와 업무협약",
+    "summary": "카카오모빌리티, 자율주행 차량 스타트업 '오토노머스에이투지'와 업무협약  비즈니스포스트",
+    "source": "비즈니스포스트",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kaGRqYzNWanA0WjROSEl5bG9NYjVlVTgtRE52ZG1zNHlkbGZVTXEtWkdnQlY4QWtobEh6ZHNLR1JNa1RaU2NOeDl0TzlfNEhfRklzaU40dkZOXzcwS2RjRXdpb2R3WEpaOXg4YUxrcmZVaUU?oc=5",
+    "published_at": "2025-09-18T07:00:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "카카오모빌리티",
+      "오토노머스에이투지"
+    ]
+  },
+  {
+    "headline": "국가대표 자율주행 스타트업, 오토노머스에이투지의 미래",
+    "summary": "국가대표 자율주행 스타트업, 오토노머스에이투지의 미래  헬로티",
+    "source": "헬로티",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5makVrUVZ4M1VjX1FjWHcxUjhfRWRRVy1wT3kwZlFxdW9nY0ZYWFgwTlZFZ3Y0YjU1ZlpmZmh0Q04ycS00R3FVTXo3YWw4Q2djbTFXNi1zUjMxOGo0LWc?oc=5",
+    "published_at": "2022-06-10T07:00:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "오토노머스에이투지"
+    ]
+  },
+  {
+    "headline": "오토노머스에이투지, 싱가포르서 한국형 자율주행 해외 진출 성과 발표",
+    "summary": "오토노머스에이투지, 싱가포르서 한국형 자율주행 해외 진출 성과 발표  엠투데이",
+    "source": "엠투데이",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqeDBYRUxHdXVBM01fTzRzOWVWanVDc2Y5VGRMZEdnRjVybnhrTVBWZlpvMjk1OVlPdkZjVWxtUE0tTlU4U2o2SzZSVjhhY2RTVmYyV3lLbzZDQ0VIMHVBUWxIZVdWd1BYdmFNaGRoSQ?oc=5",
+    "published_at": "2026-11-12T08:00:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "오토노머스에이투지"
+    ]
+  },
+  {
+    "headline": "UAE서 오토노머스에이투지 110억원 수주",
+    "summary": "UAE서 오토노머스에이투지 110억원 수주  엠투데이",
+    "source": "엠투데이",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01bnNtYW8xby1ReFlmRktvdW1oMjR0SFluVVJzRVQtVmk5NHJDZVprWWI5WEM3Q3djMjRIUG1jdFBGM1ZBNzkydFNnOEJSOHRkTmp4TGN5Q3FMSS12a00yQmdRQ3NOaW9KaTdhb082UQ?oc=5",
+    "published_at": "2026-08-04T07:00:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "오토노머스에이투지"
+    ]
+  },
+  {
+    "headline": "다올투자증권 \"현대차·기아, 로보택시 사업 구체화로 기업가치 재평가 기대\"",
+    "summary": "다올투자증권 \"현대차·기아, 로보택시 사업 구체화로 기업가치 재평가 기대\"  팝콘뉴스",
+    "source": "팝콘뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42SjI4OFdhbDZPR2FpNmJiVlV4Z2hfQWRKeXZrS3RRVUROd0hERzlBdHpjMHQyOUNGZl9yQ3BGNGwwS1R4MjRSamRCblhyMndGWjlGVUlySVJXa0Ztck9mVXBVdGpVVzJDdEpJcFFB?oc=5",
+    "published_at": "2026-11-25T23:28:38+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
     "headline": "테슬라에 돌아선 월가 회의론자…로보택시 성장 기대에 목표가 475달러",
     "summary": "테슬라에 돌아선 월가 회의론자…로보택시 성장 기대에 목표가 475달러  제민일보",
     "source": "제민일보",

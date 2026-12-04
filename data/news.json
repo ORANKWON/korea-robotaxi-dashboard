@@ -1,5 +1,454 @@
 [
   {
+    "headline": "렌터카업계 \"자율주행 서비스, 택시업계 독점 안 돼\"",
+    "summary": "렌터카업계 \"자율주행 서비스, 택시업계 독점 안 돼\"  파이낸셜뉴스",
+    "source": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kR3R3WUs0UmIzYTc4MUM4X29GMFo1QVp4VUdWQ0Q3cS0xWkMyLXBmTm5HTU5rMXlGVG1wQTM3TV9OOEU5SEZmZlRKX0k5UDFYaWRBaFQ1eC1kdw?oc=5",
+    "published_at": "2026-12-04T00:45:46+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "자율주행 택시 누가 운영하나⋯택시업계 “기존 면허 활용”",
+    "summary": "자율주행 택시 누가 운영하나⋯택시업계 “기존 면허 활용”  전북도민일보",
+    "source": "전북도민일보",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkdUxGcHNzTTBUV2JQZDBLekxNSzRBVkEydGZpbDdLMXB3ME9ZbDRWam1pMjNJRnhEWjFUU25oT3NkUjJiMElpQkpQQjNNZ3NkQjJ4YVdMZnJwcXVHd1JtN2JneGpuUW10X2c?oc=5",
+    "published_at": "2026-12-03T06:28:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "현대차그룹 모셔널·우버, 맞손…美서 완전 무인택시 상용화",
+    "summary": "현대차그룹 모셔널·우버, 맞손…美서 완전 무인택시 상용화  파이낸셜포스트",
+    "source": "파이낸셜포스트",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kMWNUY2dJcE5iXzhpUFA3bC1ERnJjbmQ4MEh4R295eTdWdlVzNDFRcmJmWDZMbWJWdlF1bWp2UFFGZDNkSzBpR2R5cmJqeGN1cVJMc1JVdC1WQWpGa0l3YWM4WjZ1TmFtcHRkZm9NOVJ4SHk5?oc=5",
+    "published_at": "2026-12-04T00:03:49+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "'성폭력 소송' 우버, '개발 지연' 현대차 라스베이거스에서 무인택시로 제휴 : 명예·실속 함께 걸린 격전지 '자율주행' 승부",
+    "summary": "'성폭력 소송' 우버, '개발 지연' 현대차 라스베이거스에서 무인택시로 제휴 : 명예·실속 함께 걸린 격전지 '자율주행' 승부  허프포스트코리아",
+    "source": "허프포스트코리아",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hUXpRQ3NuN2pxYlk1YVpFR0RBdDBEaHRQTlV2UkRuODN6WXVNd0hDbC01d3gyNkVMS3l1VGdXNEY1WEI0ek5CZFV1V2xacEZuUFJ6YzRldw?oc=5",
+    "published_at": "2026-12-03T08:10:16+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "전남광주 택시업계, 자율주행 시대 ‘생존 모색’",
+    "summary": "전남광주 택시업계, 자율주행 시대 ‘생존 모색’  남도일보",
+    "source": "남도일보",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBELWs4T0dYVHJ6T3A4RDR1VlVPejlPTzBUdUd6dmQ4Z3pQeDNkdE5SMTA1cGc3endwSmw3T0lBTThRSWRQbzd0dEVKYlk5eGJKVnZ2YVVhMnNoMzFPSFFHYk5qMVJJZjBJTm5pdNIBcEFVX3lxTE9BSTdNQmZld2UyeHphTkpDYmRMakRzcjJlUnpVN2RLN0RXYW9aenQ1MUtOZlBHUjBQZXpYV1pkWk5PLVNzYlhucGI3ck9VUFh4SXhGTm1uTkhKVTV1Yng4NGtLYmxRZFVld0pzbWl3OTM?oc=5",
+    "published_at": "2026-12-03T10:00:05+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "06화 자율주행 트럭 제작 방식의 차이",
+    "summary": "06화 자율주행 트럭 제작 방식의 차이  브런치",
+    "source": "브런치",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45M0duQk1pVnQtTDJfTnczaGFWVEJxWFh1VTE4RC12Tm5EZFo2SGJkSXRKS2dqdUxXUlBPWDNyNFNHZGdmZ0xzVDZkOEdGQQ?oc=5",
+    "published_at": "2026-12-03T13:00:27+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "[지구촌 더뉴스] “자율주행 택시 반대”…미 샌프란시스코서 시위",
+    "summary": "[지구촌 더뉴스] “자율주행 택시 반대”…미 샌프란시스코서 시위  KBS 뉴스",
+    "source": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXaGU0UndFRlMzbndJU004N2RlRHdFNEk4QndSYm1JYUVTYjEta0tLNlZpd3dyU20zRlVnLW1oNWhJd2Jwb1lpTG5PaEpNWlZJUTdGR3d5TEtpQkE?oc=5",
+    "published_at": "2023-08-29T07:00:00+00:00",
+    "tags": [
+      "해외"
+    ]
+  },
+  {
+    "headline": "현대차 아이오닉5 무인택시, 라스베가스 달린다",
+    "summary": "현대차 아이오닉5 무인택시, 라스베가스 달린다  KNEWSLA",
+    "source": "KNEWSLA",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50b2ZMczQtdno3b2EtdU9pa2lnMTJWaTRfNy1ieWpaNm01cVZ5bm5aSjVWMXFyamY2VHNjME5LYlNVTmowOXpyaHFWaUxVcWMxUTh4OExhOS1vZw?oc=5",
+    "published_at": "2026-12-04T04:04:33+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "로보택시 대중화 가속, 웨이모·우버 동시 확장",
+    "summary": "로보택시 대중화 가속, 웨이모·우버 동시 확장  kmjournal",
+    "source": "kmjournal",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFanA2VVk3a0lRY3BPZ1VoUU4tVkludi1sOV9iOGNIMjBaRmlSVEZVMnpZV2h6WTBRV3FwY2ZlZHUzTzkzTlk3dlJMMHkzYUxPS1d4ck1PeE9xZDQxbVZwOWU5UGUxX1Q4QnNB?oc=5",
+    "published_at": "2026-12-04T03:09:35+00:00",
+    "tags": [
+      "기업"
+    ]
+  },
+  {
+    "headline": "머스크 “테슬라 미래 매출 80%는 로봇”…2027년 옵티머스 대량생산",
+    "summary": "머스크 “테슬라 미래 매출 80%는 로봇”…2027년 옵티머스 대량생산  블록미디어",
+    "source": "블록미디어",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EYmxZQ3E3NjBTOHZrMmFoLXhPWUoxdmxZclpONnBtRUlzSmpDcE1Eakc1YlU5RGNjTzRzcDFfenBjTWFLaXVKNklWUzd2YkxWQkZ1Q1Y5TnA?oc=5",
+    "published_at": "2026-12-04T04:21:25+00:00",
+    "tags": [
+      "기업",
+      "해외"
+    ]
+  },
+  {
+    "headline": "\"안전벨트 매세요\" 한국어 안내…미국 달리는 무인택시 정체",
+    "summary": "\"안전벨트 매세요\" 한국어 안내…미국 달리는 무인택시 정체  한국경제",
+    "source": "한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40UFQ3WlhBelBveHFzMTNmR3cwN3UyV3ZIQzJ5RTNuV3dVc2RKTFFHZlduaXAxMW1tZHkxQ0cwTzhZNTg0UkEwa3FKT3VwbGpQMnFfQlB3Tk9VUQ?oc=5",
+    "published_at": "2026-12-04T01:42:16+00:00",
+    "tags": [
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "\"전기차부터 로보택시까지\"…한국타이어, 미래 먹거리 넓힌다",
+    "summary": "\"전기차부터 로보택시까지\"…한국타이어, 미래 먹거리 넓힌다  지피코리아",
+    "source": "지피코리아",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NTzV6dXdscVdwNGMyVS1qMDJscjlENE9PcFg0OVUxUk9nSWRPSVh6N0hiRGNWSHVadDR0b3lNOTNmZG9mMWlwQmhQTEpTR0x3SzVOMHRZNU1mc192NDg0Wi1HeXB5bUZYWVE?oc=5",
+    "published_at": "2026-12-03T23:12:02+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "“테슬라가 아니네?”…미국서 자율택시 호출하니 등장한 ‘한국차’",
+    "summary": "“테슬라가 아니네?”…미국서 자율택시 호출하니 등장한 ‘한국차’  매일경제",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOcHlDT0Z0aFdTWV9iVEF3Qi1tRWlaSjFFVFJ5QmlVMC1FRFc1Q1N1b08yVWxmTGpuTHFSdkpqcjB6alQ2MUQ2dDU3SFlwdw?oc=5",
+    "published_at": "2026-12-03T20:57:12+00:00",
+    "tags": [
+      "기업",
+      "해외"
+    ]
+  },
+  {
+    "headline": "현대차-모셔널, 美 라스베이거스에서 로보택시 서비스 돌입",
+    "summary": "현대차-모셔널, 美 라스베이거스에서 로보택시 서비스 돌입  데일리한국",
+    "source": "데일리한국",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zWXpGVGt5Njd1U1Z5YmdETGE4VkgyM25YdG1uVXVuM3p1R1NGODhLaEhqMzRGRENHSXlmQVBxZFlBTFktbndQckdKaVBTdzAtN3QxZlFzNGlqTDBFbmxLQXR0RFZGUWg5ZGY5NVUwNNIBc0FVX3lxTE5VUTRXSXFXQXBRTlNPSUQxdzlYOEZyeHMwYVdXZWdhU0E3cHZlY3JOTHA2YzRDMTZfWUItdW9FWjgxY21pdVI5Ym90ZHBXbDFxTUwwakxlQmtYVXpPNHEwbG4zVlpZMFppb1hwUmVEZWU5Z0U?oc=5",
+    "published_at": "2026-12-04T00:19:22+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "모셔널 美 로보택시 출격, 광주선 실증…정의선 “안전한 자율주행 선보일 것”",
+    "summary": "모셔널 美 로보택시 출격, 광주선 실증…정의선 “안전한 자율주행 선보일 것”  아시아투데이",
+    "source": "아시아투데이",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkZUdMbFptZTd0RkR6ZTRlS2VqRUVjdnFwNFJ6T3RzYkJRZDlzTm9GZFF6OTF5Ui0tc2d2TkJ0WkZ0bWNmVnRLOHBSOW1WZ2VDLURqdW9lWWZpSl9zQllsOUs3VmVYbi1jRHU0bWJB?oc=5",
+    "published_at": "2026-12-03T08:06:10+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차그룹, 美 완전 무인 로보택시 상용화…자율주행 수익화 시동",
+    "summary": "현대차그룹, 美 완전 무인 로보택시 상용화…자율주행 수익화 시동  아시아투데이",
+    "source": "아시아투데이",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qM1U1T1JjU1NpQU5hZjRGMjZib0RpbXNZNDlQdzN3clRoY0p2VmlScDVmUEN5Y3hYeHh2cmpVSzFSd3NuWno0WXVoREtmUHA3dURFRTF1VWlpM1NOZ2V0Q0lDNjZXd2VfbS1RYld3?oc=5",
+    "published_at": "2026-12-04T05:33:20+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차그룹 모셔널, 미국서 완전 무인 로보택시 상용화…우버 맞손",
+    "summary": "현대차그룹 모셔널, 미국서 완전 무인 로보택시 상용화…우버 맞손  신아일보",
+    "source": "신아일보",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zWWRSenJoeVJVYTRtTzdubUJNQWJIZ2FFeDkxS3FIUGRLNmx3OTAxQlYtSjNyRS0xcnAxclBydXQtX1FNRl95d3BVQXZmTGZlaFVHRGY4djRudTVTeTdkTmR2NHVHY1ZjcHY1VE0wUGk?oc=5",
+    "published_at": "2026-12-04T04:19:07+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차그룹, 6년 만에 완전 무인 로보택시 상용화…美서 첫발",
+    "summary": "현대차그룹, 6년 만에 완전 무인 로보택시 상용화…美서 첫발  서울경제TV",
+    "source": "서울경제TV",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pR3V3dUJFSVZrVXEtRDBaUW5OZWZaaXFRWUxPZDljc0JlQmV4QUJhOFFwc0tnNWoyOFVNNG5WYUsweUR6Tjc0NnFrOGgzbk00S1dIZWlsTUUzZDBUR1dtYWl5RVY?oc=5",
+    "published_at": "2026-12-03T23:51:11+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "운전석 비운 아이오닉5, 라스베이거스 누빈다…로보택시 상용화",
+    "summary": "운전석 비운 아이오닉5, 라스베이거스 누빈다…로보택시 상용화  머니투데이",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OS3ZrU1hkaU93WERnMEk4TU4yUnppVENHY0IxeWZ1a1pvYUdwOFB5SUFzc1J4NnVIZlFWOGI5ZjEzaHRiZFprMnlwT3R6UGhIN05uLUREaXNXQnN6OXVsbFRhaWNJVmZGN21JeEpBbWhyQdIBckFVX3lxTE9OS3ZrU1hkaU93WERnMEk4TU4yUnppVENHY0IxeWZ1a1pvYUdwOFB5SUFzc1J4NnVIZlFWOGI5ZjEzaHRiZFprMnlwT3R6UGhIN05uLUREaXNXQnN6OXVsbFRhaWNJVmZGN21JeEpBbWhyQQ?oc=5",
+    "published_at": "2026-12-04T00:43:12+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "모셔널, 라스베이거스서 레벨4 로보택시 상용화…현대차도 무인 주행 시대 연다",
+    "summary": "모셔널, 라스베이거스서 레벨4 로보택시 상용화…현대차도 무인 주행 시대 연다  이코노미사이언스",
+    "source": "이코노미사이언스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwZDluQTlwclR3LVppc05MWGxnNUI5OFRNUUg0eU9OS25La0czRUR3N05PVnZFQ25XLTlHTnBmcF9lNzZrdl9QRUFHYW5KQWtuSUhFSUtndWtrbGIwQmNmMWdFbTUtQUJPc09UWkhSdw?oc=5",
+    "published_at": "2026-12-04T03:24:22+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "모셔널, 美 라스베이거스서 로보택시 상용 서비스 시작…우버로 호출",
+    "summary": "모셔널, 美 라스베이거스서 로보택시 상용 서비스 시작…우버로 호출  동아일보",
+    "source": "동아일보",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EbXhrN0Q3MmFtTnFhaWxQSVI2UTlJZ0g2dHl3TE0yZU5Yb1BveDFZa1VMSlJmLW9ud1hkUkNlc29GQ3VTY2ZvUmRzaVRFZHVKZWJhZ0QzMmhQNS01eGRJRUlYa2xMaEdTY0UtWDFsQ09EU3dwV0HSAWZBVV95cUxPWHo0MGVSU1NrYnFHeUpqb2VhVFhPVWI5bnNzdlUyYV9KaHF5OTM3WGN6WlpZSWJ0b1poUzQ5eWhlZkVuaWR2eGk2bXFZaDIyN1FCT0pqSU1EVnIxMGNMMHZ4cFVkOGc?oc=5",
+    "published_at": "2026-12-04T04:49:19+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "[이주의모빌리티] 현대차 모셔널, 美서 완전 무인 로보택시 상용화 外",
+    "summary": "[이주의모빌리티] 현대차 모셔널, 美서 완전 무인 로보택시 상용화 外  딜사이트",
+    "source": "딜사이트",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mbVIxWUwzQnRBSW0tZkd5a3NMakRuZ0FyQnY0dG0tZjBUeHp1aXI4QVJFMVBPcnlVanl4TXpGdVFoTUlObVNQX0hhNVhhUGs?oc=5",
+    "published_at": "2026-12-04T02:20:17+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차 아이오닉5 무인택시, 美 누빈다...무인 로보택시 상용화",
+    "summary": "현대차 아이오닉5 무인택시, 美 누빈다...무인 로보택시 상용화  아시아에이",
+    "source": "아시아에이",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83blVBOTNlaDV1YjdHUGN0dWgzOFJ1QkNqamZMM0FGdFNmNTR6cTBab2gxelRacWx2ZEYyR1BqREZLeXRhZm5hY1BjV3B1a0JRczNMYk1rRzhtRTc1cWllVXZwdENyNDVQMUHSAW5BVV95cUxOZWE5Yk1COFFUNDdaY1Z2NU5WaXBlbm9DTjJjZUQ4UzRfOUQ2TFN3OU94Ul9LQm9WYTdBcnhINS1jU2JBeTNHRkJuT0N3MzN2bkxTaVVjUGZVb0dEWVB1TFBhODUwc0lqVWRTY3VFUQ?oc=5",
+    "published_at": "2026-12-04T02:01:03+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "시험주행서 상용화로…현대차, 美 완전 무인 로보택시 경쟁 합류",
+    "summary": "시험주행서 상용화로…현대차, 美 완전 무인 로보택시 경쟁 합류  포쓰저널",
+    "source": "포쓰저널",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nc1FCbV83TDRHT2s5d0VoaTJYSmpIaG1yU0gwbFZuWG9GNDVuOXBGclpCQ2NBd3RQZGUzRWpkS0l2cDNxWFRQZl9GRkhTc3lSUTF6RDhGNFJRTHVzUzhuRXU5UTE?oc=5",
+    "published_at": "2026-12-04T02:02:43+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "\"운전석 비운 아이오닉5\"…모셔널, 美 무인 로보택시 상용화",
+    "summary": "\"운전석 비운 아이오닉5\"…모셔널, 美 무인 로보택시 상용화  지피코리아",
+    "source": "지피코리아",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5md0VELTgtN0xvMDM4Qm02MzRDeUh4QkRzODlZbGlvZS04OTFKVTlLTVVSUUFrUVUxMnQxVjRvdHl2eHVJa0JlcGc0cmJkb3l6cjhFcDB2OHVIUkZEVExxc3Vqa2xYLXlObWc?oc=5",
+    "published_at": "2026-12-03T23:59:06+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차 아이오닉 5, 美 무인 로보택시 상용화…모셔널·우버 서비스 개시",
+    "summary": "현대차 아이오닉 5, 美 무인 로보택시 상용화…모셔널·우버 서비스 개시  인더뉴스",
+    "source": "인더뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvaW8xT2hqTW84S2pfellGbE9nNHBOdkdRRTBocFdwN253TFZhWm42OHJPdUxxRFAzZWlMWUR3X3hjaHJadktTdkp1OVZUNmtLbjhwaWpMLURyUVpySWs3QUlmemU?oc=5",
+    "published_at": "2026-12-04T01:10:24+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차그룹 모셔널, 라스베이거스서 ‘아이오닉 5’ 로보택시 상용화..자율주행 ‘레벨 4’",
+    "summary": "현대차그룹 모셔널, 라스베이거스서 ‘아이오닉 5’ 로보택시 상용화..자율주행 ‘레벨 4’  데일리카",
+    "source": "데일리카",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxUWRGTkJZSFRLc01IVlU1SnVHVVpTd2pJbnFjbkVIN292cDVDb09QY2NneTBHeWYwdmlhN1R3QmNqV1lTQ3dKTERvMjZXcldWMjV5ajNjU3Q0ZmlHOTYxdlhQWHNXWWdqT0lUNnBDUHRPSVR6Nnc?oc=5",
+    "published_at": "2026-12-04T04:59:20+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "모셔널, 美서 완전 무인 로보택시 상용 서비스...현대차에 훈풍?",
+    "summary": "모셔널, 美서 완전 무인 로보택시 상용 서비스...현대차에 훈풍?  초이스경제",
+    "source": "초이스경제",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrTVVRZjJYbm9JN2lHLTZWSm8ya3VudURLWFFTclJ4MDN6TUdueW1UMTNuV3ZjOWxyU2NkNDhGQ3k4ZllTd0JtLV9aTk5Yc1Q4RTlsMlg5MkdoR1FQckFlaG4xc1FDdXJsX19qNC1GLXXSAXNBVV95cUxPcFBqSWJTQ1JyVWpRVnFtMXZqeVh6ZktjWjFIdjhyREJPT29xWkZTZlR0d2RodVZGUkJ6bmVNQzI1cVZpTEo4YkZjeFRudzg0TENRTnF1VmI2TGZUTDZHeC1FNXROREs2R1E3ZE1iVVAtSEdJ?oc=5",
+    "published_at": "2026-12-04T01:11:35+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차그룹 모셔널, 우버와 무인 로보택시 상용화...라스베이거스서 운행",
+    "summary": "현대차그룹 모셔널, 우버와 무인 로보택시 상용화...라스베이거스서 운행  www.ppss.kr",
+    "source": "www.ppss.kr",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBZXlZcGhIRkk5TTQ3TmFwY0NvUVJwekZjdnZab1c2VVZ3SWxteThlNDdzRnJiLTBVTk1yQkNxcEhObE81NFE0cHA1Z1NWN3l4LUdLRGhGWm55NFVuSHhacEVjTS0?oc=5",
+    "published_at": "2026-12-04T00:51:31+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "[위클리오늘] 모셔널, 美 라스베이거스서 완전 무인 로보택시 상용화···아이오닉 5 기반",
+    "summary": "[위클리오늘] 모셔널, 美 라스베이거스서 완전 무인 로보택시 상용화···아이오닉 5 기반  위클리오늘",
+    "source": "위클리오늘",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wUXk3QXI0TVd6QnF2WTVzXy11ZEZlX09MS01zaExsQ0pFaWZXX3dIaVdlVS1IckV6Mjc5cTh4S1AtTXo5Q2UwOWF5Y1pxS2xqNGJPQWFVNVZFaGZXbExLbnlMVkt1OU40ZjZ1M0Y4aw?oc=5",
+    "published_at": "2026-12-04T03:41:59+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "[심층분석] 현대차 합작법인 모셔널, 무인 로보택시 상용화… 남은 숙제는",
+    "summary": "[심층분석] 현대차 합작법인 모셔널, 무인 로보택시 상용화… 남은 숙제는  글로벌에픽",
+    "source": "글로벌에픽",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iVi14X1FiLThTTmlpTVZEVXl2TW5nck15LWNCbmt3VlA5Z2ktUXZYQ0c0U3ZsdWM1a0VmdTBpSHM1TUdMVkdkMG42MXBweHpSNFRvNVJBXzFLRXhyR0pjb1RROXE1VjVmWTVKRXlnRC1OUE5lNHlkc3o4bTE?oc=5",
+    "published_at": "2026-12-04T01:43:40+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "\"운전자 없이 달린다\"…현대차그룹 모셔널, 美 로보택시 상용화",
+    "summary": "\"운전자 없이 달린다\"…현대차그룹 모셔널, 美 로보택시 상용화  시사포커스",
+    "source": "시사포커스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QRnBqbV80ZFBzSm9POV9FZWZGYzV3aEtKdFJaWlFZNVZSV09zVVNRMzdkZ0FUX0pWXzRQR1VnY3J5SUhKUFhBeVl1dHV1eHRhV2YxWmxjRkdWc0N6eWU4bUx1UUgweFV1MjZNZjluNA?oc=5",
+    "published_at": "2026-12-04T00:33:52+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차 모셔널, 완전 무인 로보택시 상용화…우버 앱으로 호출",
+    "summary": "현대차 모셔널, 완전 무인 로보택시 상용화…우버 앱으로 호출  한국경제TV",
+    "source": "한국경제TV",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vYzNSMXh4TDFWcmRiMHFoamlqbTlBTXVhbktCY3Byd0FwME1wLWYwT1Q5b2h3X3VoUHlONzlJTUNQRXZIME5DemhsUXJPSnZ6dzlKWjhQMUxqYUpVVzY1OVhidE9rLWxWRDZWNElZNlRJcFgweFdn?oc=5",
+    "published_at": "2026-12-04T01:06:00+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스 개시",
+    "summary": "모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스 개시  이지경제",
+    "source": "이지경제",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yWFROdzlGUFVnakh0eHRBRHp4NHg0S0l4dHdrSnk3UXJ5bUk3NkRUWmNpLWt5Z3p3MmlMMjROUk50ak1HU0V5RVNQT2Y1Z000c05HRVA5ZFVzMlZjY2dUamhMQ3hnbGwxaGw5ZGZR?oc=5",
+    "published_at": "2026-12-04T01:44:12+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
     "headline": "현대차 모셔널, 우버와 손잡고 '자율주행 택시 격전지' 라스베이거스에서 로보택시 운행",
     "summary": "현대차 모셔널, 우버와 손잡고 '자율주행 택시 격전지' 라스베이거스에서 로보택시 운행  YTN 사이언스",
     "source": "YTN 사이언스",

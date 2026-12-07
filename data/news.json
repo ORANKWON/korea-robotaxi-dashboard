@@ -1,5 +1,337 @@
 [
   {
+    "headline": "중국 선전 자율주행택시 살피는 오세훈 서울시장",
+    "summary": "중국 선전 자율주행택시 살피는 오세훈 서울시장  연합뉴스",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pRWpRMTNvWjlPdnEySXlLN21FWG9MRTF2Zmw1QWdxUm5VUUNaTkFjVFRVNDlXUkFRd2xVa1BEMENJOG1qbWtROWo1UlNsblN4Y0NSMGR0LTltaW5BbVNEedIBYEFVX3lxTE9pRWpRMTNvWjlPdnEySXlLN21FWG9MRTF2Zmw1QWdxUm5VUUNaTkFjVFRVNDlXUkFRd2xVa1BEMENJOG1qbWtROWo1UlNsblN4Y0NSMGR0LTltaW5BbVNEeQ?oc=5",
+    "published_at": "2026-12-06T04:21:45+00:00",
+    "tags": [
+      "해외"
+    ]
+  },
+  {
+    "headline": "車업계 \"로보택시, 자국 생태계 참여형 모델 구축해야\"",
+    "summary": "車업계 \"로보택시, 자국 생태계 참여형 모델 구축해야\"  이데일리",
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDEyZ3dPby1lX0xyUWx5dkYyWktDN01RRzJjamtVZkhCNzJMQ0F0WEtJdE9xSFlCUmhuSjN1TmkxUTloZGlFMzloaHpyUVN3czdWMFdlaHpreHZmMEEwWHR1cWhDZE50ZV9hbkRsQmx2aGUtbU53ZE0tLWQwS1Q3MA?oc=5",
+    "published_at": "2026-12-07T02:00:36+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "테슬라 로보택시 누적 1,100만 마일…10일 마이애미에 사이버캡",
+    "summary": "테슬라 로보택시 누적 1,100만 마일…10일 마이애미에 사이버캡  AI 매터스",
+    "source": "AI 매터스",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mTnNvZlVEWkd2ekswM1ZGS0JYWEQ2VGFidzJ2SzZvU25TS0ctR2tUSWJqUEtZSWhOT25nSmw4N3pkMWd5VzhBV3RXMHl2MWprRDJ1bQ?oc=5",
+    "published_at": "2026-12-07T05:14:15+00:00",
+    "tags": [
+      "기업",
+      "해외"
+    ]
+  },
+  {
+    "headline": "한국어 하는 '아이오닉5' 무인택시…미국서 먼저 달린다",
+    "summary": "한국어 하는 '아이오닉5' 무인택시…미국서 먼저 달린다  Daum",
+    "source": "Daum",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpZ2ZvZG5tdkFpelpCaE4zZ3dYbHJXQ2NZQVZyQVJiX2RDY0ZMRWxNNmFuSVdHY1BzMGU1MWZnR0Q4UmtGaGc?oc=5",
+    "published_at": "2026-12-03T00:41:21+00:00",
+    "tags": [
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "KAMA, 로보택시 생태계 구축 촉구…국내 기업 참여 확대 제안",
+    "summary": "KAMA, 로보택시 생태계 구축 촉구…국내 기업 참여 확대 제안  데일리안",
+    "source": "데일리안",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNXpTejByWDFiOC1lLXNHWkw5QnBPeE9XdlM4dEFxT20xYTU4TVBFOWhvNTE4ZDZzb2wyU1d1VnVEZjIydC1ydlZYR2NQd3A3bUZaMVRSRzdnVlNFaFplVFJiLXQ3M21Ibzg2UkptM1Y4UGhUTnliSEI3SzhsbjNWQ2tZR3k4WTAtYW5nVnd3OHBESlczVVU2ZHF5VmIxV2drX2hBdFQzWHlmeUVHbEN0TTQwZnUzWFU4amM4X1pselV5Qm5jbjNFUl95WW5od2dDeGRVaV8takhXSTlrdHFLUzVfblEtZC1TZ1FFeXExdk9TWDRQcXlZTQ?oc=5",
+    "published_at": "2026-12-06T21:00:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "한강 UAM·무인택시… 미래교통 상용화 속도",
+    "summary": "한강 UAM·무인택시… 미래교통 상용화 속도  세계일보",
+    "source": "세계일보",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pS0xEekdldTQ2R2pYSWVqelhHOHNON2pjMS01UmlSai0yb3VPNkNKQjJ0UWJyWUFhOUVtcGxKbUNkNWtTMWZ6VENNTENNUS05UGJ2V1lHNU5vbDlhNktCSDNPQUJxYmcya2JJ0gFUQVVfeXFMTl93RGdNUXlvYS12T0d3RDBIbkZQR3Y3QUhOc1RXclN0dXE0QkZpb3dWS0ozbHFDQlFzQmp5LTVZSzdEUGg3dUFXX3RQUDRFMklfQlAw?oc=5",
+    "published_at": "2026-12-06T21:00:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "택시 1,300대 넘치는데…자율주행차 추진에 반발",
+    "summary": "택시 1,300대 넘치는데…자율주행차 추진에 반발  KBS 뉴스",
+    "source": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05QlQtMDNkTVAtTUloUHp3MDRBa0xOUldoR2pOWWtLWDZieHZtclNJT0tWSjBkSDc4c0x0SUY5ZWNzMkhITjBqSW93SzFqX2Q2ZVZzRE5yZGppUkVGSTNIOEc3NkdXdw?oc=5",
+    "published_at": "2026-11-13T08:00:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "\"로보택시 경쟁, 기술에서 운영으로\"…KAMA, 국내 산업 생태계 구축 제언",
+    "summary": "\"로보택시 경쟁, 기술에서 운영으로\"…KAMA, 국내 산업 생태계 구축 제언  뉴스핌",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NOXhyQXRGbm5ZMEtEUlljVVFCUm1yMFFoc1Y3WTc2YkR0bFpxTG9Dc2RBd3pOTklnTEZpYUI0XzBOVVZtZUtUWmV5czJ1aUwxaGFReGhlYVlHR0dr?oc=5",
+    "published_at": "2026-12-06T23:00:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "KAMA “로보택시, 해외 기술 도입보다 국내 산업 참여 구조가 중요”",
+    "summary": "KAMA “로보택시, 해외 기술 도입보다 국내 산업 참여 구조가 중요”  이투데이",
+    "source": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkY19YUW0wV3ZRd3ViY21xUWVIVFk5V0p1dllOUlJPSmdwOEFLbVJBMWxUekw3aEFIT3ZrZE0zQW9DZG1oRUMzbHRXQkV1X1ZRNHoydA?oc=5",
+    "published_at": "2026-12-06T00:28:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "美·中 무인 로보택시 달리는데 韓은 아직 실증…KAMA 제언",
+    "summary": "美·中 무인 로보택시 달리는데 韓은 아직 실증…KAMA 제언  뉴스투데이",
+    "source": "뉴스투데이",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGLXdWb2NYZWJmcGZ2aEdoRE5WeW52RVdUR0hidTBsQ0kxcXVwOGNXRVVabGw5VXcwb3ZSVmEwRmVCRUd1QUVNOWEyZlUyNUJBY2FhTjRkYXh6TVBaS0E?oc=5",
+    "published_at": "2026-12-07T07:11:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "주요국 로보택시, 자국 기업 참여형으로 도입... 국내 모델은?",
+    "summary": "주요국 로보택시, 자국 기업 참여형으로 도입... 국내 모델은?  https://www.mocar.kr/",
+    "source": "https://www.mocar.kr/",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2TUJRMXFwa1NkNk01VndfbHJjX0h6aDJLZDc2U09mdGR3djZOaFVOOWRhMURfWHdxaFlwaFNTaFJVV01yRGRJblkyWTNDNnJYMTNfLUZvMERwZERpYzhYRzU3Zw?oc=5",
+    "published_at": "2026-12-06T23:48:46+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "로보택시 패권 경쟁, 기술 넘어 ′글로벌 생태계 전쟁′…K-모빌리티 새 성장판 짜야",
+    "summary": "로보택시 패권 경쟁, 기술 넘어 ′글로벌 생태계 전쟁′…K-모빌리티 새 성장판 짜야  메가경제",
+    "source": "메가경제",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PWEQtOVlYYnV1SXlEcDU3bFpQbU45Yy1Sc0NDV0t5VE9JUEhsRjFmSUJUcGh0N1lJd1pyOHpMcWZDaFh5T3JRLTd3QTFwOXFNSktLTGtNSXk4VDlHTG9MMzdkQktzb243aGZNQmNRNUdxUdIBckFVX3lxTE5PWEQtOVlYYnV1SXlEcDU3bFpQbU45Yy1Sc0NDV0t5VE9JUEhsRjFmSUJUcGh0N1lJd1pyOHpMcWZDaFh5T3JRLTd3QTFwOXFNSktLTGtNSXk4VDlHTG9MMzdkQktzb243aGZNQmNRNUdxUQ?oc=5",
+    "published_at": "2026-12-06T22:31:33+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "기존 오너는 뒷전… 테슬라, 로보택시 전환에 서비스망까지 동원",
+    "summary": "기존 오너는 뒷전… 테슬라, 로보택시 전환에 서비스망까지 동원  유스연합",
+    "source": "유스연합",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBMW84N3BYRERPOEZzVmFvd1Q2RUlOZUFRYmdDcTRtZmEyLUNPb1VrXzk3ZDJzbkZHZlNXNGwzRXVkbVdTLThqakhyR1VDWmpuU19J?oc=5",
+    "published_at": "2026-12-05T21:28:04+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "車업계 \"로보택시 상용화, 기술보다 '함께 운영할 생태계'가 먼저\"",
+    "summary": "車업계 \"로보택시 상용화, 기술보다 '함께 운영할 생태계'가 먼저\"  뉴시스",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kSG9YNWNsLTZIR2Ytd2tSYmE1VDdWZkNJVndPb3lUdC1GVmg0RW5jWU12M2FBT3dJQkVubEJRRmp3Qk5ITmdSc0hZaUgyTVZCQWRLOEFsZF80clJJRk5TQtIBeEFVX3lxTE41RGdhN0hTSVJvVk5zUWloQ0ZINDFHUGFVWFhNM3NxOXdhM2pBeG5kcWQzSmVuRWNlOEc0Y0JyMmZZTjU4aGtOV3F6cWZuemdJLXJ0aXFCcDJfMWlGYms1eVRCS1IyTVcxRldtbHdud3lJOFpkVk45Mg?oc=5",
+    "published_at": "2026-12-06T00:44:37+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "\"로보택시 경쟁, 기술→운영 생태계…지금 국내구조 설계해야\"",
+    "summary": "\"로보택시 경쟁, 기술→운영 생태계…지금 국내구조 설계해야\"  연합뉴스",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JZllPQnpCTHlGMzFvQVUxcHFOem1vUmZKY2Jxdjl0Nl9ZMTdRN19XTndsX2cwOEMxb3gxTTA1WDFrVktrUUFmWExsN0E4TEdaYUVNbm9ETXc2WlnSAWBBVV95cUxOakV3blRVWTcwUDJZQjR4MWNjTTlaVmhBWm1xWi1RV015SnRkTTZySjJjRjRwMy1iekVHamxXRE9OSW5GbkRRWUlBT0l1eExiSlBUdTBib3VkclljUXJRejg?oc=5",
+    "published_at": "2026-12-06T00:14:42+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "[기업] 현대차 모셔널, 미국서 완전 무인 로보택시 상용화",
+    "summary": "[기업] 현대차 모셔널, 미국서 완전 무인 로보택시 상용화  YTN",
+    "source": "YTN",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qT211QXRvM0IzY1dWZEVfLTNxQUxwdDhHR3FFSVNFMzZoU0ROYTlJQUhsR2RjS0tQaU1wTUdJQlBsWTdhd1lkeDhSV0NCb3ZZM2VHS3JJZlpzSHI3bHc?oc=5",
+    "published_at": "2026-12-04T22:03:00+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "로보택시 상용화 경쟁, 기술 넘어 운영 생태계로…“한국형 원팀 모델 구축해야”",
+    "summary": "로보택시 상용화 경쟁, 기술 넘어 운영 생태계로…“한국형 원팀 모델 구축해야”  폴리스TV",
+    "source": "폴리스TV",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2NHBoak9OSUpLVXRMLVBhamJnZ0NkaFpzNDlHWjR1THJrZmRnektFcXZKT0FqUGVSVTkxUFYyRkJiX19GekMxYlhRX3ZucWN3Wmd6OFlrZnR5OVByUTFva2hmUlh3Rl8wVU9tRA?oc=5",
+    "published_at": "2026-12-06T02:15:13+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "정의선 \"2년 내 자율주행 추격\"…현대차, 모셔널 앞세워 속도전",
+    "summary": "정의선 \"2년 내 자율주행 추격\"…현대차, 모셔널 앞세워 속도전  지디넷코리아",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10ZFVsS1RwaUVsTzQwTHdVaGRTeDZxa2tEaUxTdlVkVG9VWjlwVmlYbGU3MW8yc29mYV9FYVc3T1NWZ3owNjBMbzlaZjJ3b1dld09fTXVB?oc=5",
+    "published_at": "2026-12-07T02:20:19+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "운전석 비운 아이오닉 5…현대차 모셔널, 美 무인 로보택시 상용화",
+    "summary": "운전석 비운 아이오닉 5…현대차 모셔널, 美 무인 로보택시 상용화  파이낸셜뉴스",
+    "source": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qdXRUVUkzWHY5LWxtSGNBOF9vRVUxbGlDY3FPT1B1RHYzbUpQR2pkQ1lRV2VLN2xSR0Y0SWYtSmVsSmRIbDdiLXRBcFdWRWVWMHZ2V1lHUHdVdw?oc=5",
+    "published_at": "2026-12-04T00:07:14+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "운전석 비운 아이오닉 5…현대차, 美 로보택시 첫발",
+    "summary": "운전석 비운 아이오닉 5…현대차, 美 로보택시 첫발  서울경제TV",
+    "source": "서울경제TV",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wbDIxRTFHTnNadzVUTjJJSFRLQktQQXdranRnLVYzcTdDWVBYVWpORldnV09TeFUxSVRGd2FGRnFQMVZ0NTc2UlZhVUJtSjJhMDJmbXpuTjUwRG9pcUdRcWNVdDd3VHBCMmZr?oc=5",
+    "published_at": "2026-12-04T09:28:50+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차 모셔널, 우버와 라스베이거스서 로보택시 상용 서비스 시작",
+    "summary": "현대차 모셔널, 우버와 라스베이거스서 로보택시 상용 서비스 시작  IT타임스",
+    "source": "IT타임스",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jM1BRczJIcl9rNVBWeEVCMFV6eWtGRG1Qd1lyaUNsUjcwN0Z2VEZfWGcwNTNOdGxpbDNBYmhabFFYbVVxMDZ3eWRvbWZXOUtKUk5fWEtEVnVJU1lFejJlTVBqbmlTZk5Y?oc=5",
+    "published_at": "2026-12-04T08:11:55+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "[글로벌 테크·모빌리티] 현대차 모셔널, 라스베이거스서 완전 무인 로보택시 개시… 웨이모엔 ‘SPV 투자 열풍’",
+    "summary": "[글로벌 테크·모빌리티] 현대차 모셔널, 라스베이거스서 완전 무인 로보택시 개시… 웨이모엔 ‘SPV 투자 열풍’  AI넷",
+    "source": "AI넷",
+    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5fX3Fid1JpWGhINjFqaHNZa2hjTmNEclpnb0hTblFwclc5TG5fMGpGUHlmenU2MXktOUFyTTZDX2k?oc=5",
+    "published_at": "2026-12-06T23:26:00+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "모셔널, 美서 ‘운전자 없는 로보택시’ 상용 서비스 돌입했다",
+    "summary": "모셔널, 美서 ‘운전자 없는 로보택시’ 상용 서비스 돌입했다  AP신문",
+    "source": "AP신문",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EZHlqenE3dkZQVDFEMlZ6THIyYzIwVkFrUldOTkF6cmp1eE9kc3FlM3RLUnlXelI3cGhsS2xCa0tsNFhBT1lFcGJaajRWQmdkSlRHMlpiNzMtTkFJYkRNR1hvRzBRQUJ40gFsQVVfeXFMUDV3X2VWaFFBUTY4Y010Wk5UYkZ5dllMajctcUJJREZVLWxrdWxmaFlrUFpXMi1lb3lrUnNiTTdxOTJRNnlpN202TXFUd2NYYmhFNXdNX1JNMFdsWFFTU1pLcUc0VFFWYUtHWEl3?oc=5",
+    "published_at": "2026-12-05T04:23:44+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "[이슈]자율주행 택시 2대 달리는 동안···웨이모는 누적 2000만 번 탔다",
+    "summary": "[이슈]자율주행 택시 2대 달리는 동안···웨이모는 누적 2000만 번 탔다  교통일보",
+    "source": "교통일보",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vT0huLTFYenNyRzFFVHhOeHZObDREV0hPd0xHZFp6cU5RQVBOdEZiM1lrakVLd1V5cGx0aGpSd214Sm5NRkxicXI4ZUJNRVVhb3RuVmduazdaU0RD?oc=5",
+    "published_at": "2026-08-07T07:00:00+00:00",
+    "tags": [
+      "기업"
+    ]
+  },
+  {
+    "headline": "자율주행 택시 '웨이모' 유료 서비스 시작",
+    "summary": "자율주행 택시 '웨이모' 유료 서비스 시작  미주조선일보",
+    "source": "미주조선일보",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYVhNVzRiNEl6Z2F4X0xQNHktTTd3Q0g3SG9rLTRZVU5CYUZNbFVoVmYwTi1hR3h2ckl4eWlXY0FLTjVhZzBhTTg2ZEZNMk9jenFSQllvVHktWXRBQnRYMDFWczdJSE5rejRhSnBMb3FNWUk5RFViYzFUZjMwTi10Q20yX1RFdlpacFBxeS05UFR0eFZKXzVfOVpVV1Q0V3dsZmYxb1ItcFA5MFJKbjhENEVWdUU3SEVUYU1JOVJTS1BYMDdCeW5ZNVMzRFBfamp1Ync?oc=5",
+    "published_at": "2026-11-20T20:07:45+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "샤오펑 자율주행 로보택시 '요요' 12월 일반 공개, 광저우 전역 레벨4 시범 운행 돌입",
+    "summary": "샤오펑 자율주행 로보택시 '요요' 12월 일반 공개, 광저우 전역 레벨4 시범 운행 돌입  글로벌이코노믹",
+    "source": "글로벌이코노믹",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVGRqeHg5U1VrMGxUWEUyclhycUJRTlh3dEM4ZWtONDB4MHpVWjJNbzN6Y2RWTnBBMHNYMExCWm0tUWVPTG5GTG5NaDh6YlhSY0Z6Wm1saHVvUXRXajJkQ0k3cVhiYy1UanNWcGw0Ymp1N0g2RVFhbUxuOXFmSjh4ODRuNA?oc=5",
+    "published_at": "2026-12-06T22:47:40+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "中 포니AI-볼트, 스페인 말라가서 레벨4 로보택시 서비스 추진",
+    "summary": "中 포니AI-볼트, 스페인 말라가서 레벨4 로보택시 서비스 추진  로봇신문",
+    "source": "로봇신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43YVRhcDlkRnZDMHN4U1ZVd3N2NXIzZnJoQjByRXVWY2FEWENzU2FFb0liOW44V293ZWdDRVE2QlJremE3aUpEMGlzNGJxeXRxbEkyaFJlNE9oSnhkV2x1ZnBraHdwYUN2YkhzQQ?oc=5",
+    "published_at": "2026-12-06T16:15:33+00:00",
+    "tags": [
+      "서비스"
+    ],
+    "companies": [
+      "포니링크"
+    ]
+  },
+  {
+    "headline": "자율주행자동차 사고 신속·정확한 피해자보상",
+    "summary": "자율주행자동차 사고 신속·정확한 피해자보상  보험신보",
+    "source": "보험신보",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ndmNpTjNRVERUYzBFVUY0YWYzeDBMM0lHY1FUdTVGdFczcThTaUJYdTlDUGNJN0dzWUpwekRUVWRQYWQyWGhfbVVGTm9PYjFNel8ycUMzZlhXU1pTSjFkbU1JeG43OW5XM2Zv?oc=5",
+    "published_at": "2026-12-06T15:00:00+00:00",
+    "tags": [
+      "사고"
+    ]
+  },
+  {
+    "headline": "자율주행 셔틀 내년 전국 달리는데…‘무인차 사고’ 보상체계 정비 시급",
+    "summary": "자율주행 셔틀 내년 전국 달리는데…‘무인차 사고’ 보상체계 정비 시급  전기신문",
+    "source": "전기신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MLTVycWRJQzV1SkRrNGZiSDdNLXpUR05qOXNqWS1JNmZ5ZE0taExnNWpBbnNTbG13akhCcWJWMjhOMDkyX3R2M25vYW90T2NTTGdDQ0I0YXZzUkY4UEJPMk9JZkg3b05abEpaYdIBcEFVX3lxTE1WNWxNQVZLdXU3UEMzQ24wWUNFZEotOTV4VFF2aUpDV2xEblpYRHB0US1Mb2ZLMWNYbFBvSl9XeEJjWU9QNGVHazcyelBvQ1hpSnBhcGRLVzNzZThTTDdrdnQ1TU5jZF9iZml0UzJ6aUI?oc=5",
+    "published_at": "2026-12-04T00:26:45+00:00",
+    "tags": [
+      "사고",
+      "서비스"
+    ]
+  },
+  {
     "headline": "미·중에 수억㎞ 뒤진 자율주행 데이터…‘영끌’로 따라잡을까",
     "summary": "미·중에 수억㎞ 뒤진 자율주행 데이터…‘영끌’로 따라잡을까  한겨레",
     "source": "한겨레",

@@ -1,5 +1,472 @@
 [
   {
+    "headline": "현대차·기아 '셔클', 서울 무인 자율주행택시로 영역 넓힌다",
+    "summary": "현대차·기아 '셔클', 서울 무인 자율주행택시로 영역 넓힌다  머니투데이현대차·기아, 서울시 무인 자율주행택시에 '셔클' 적용  전자신문‘기사님 없는’ 첫 자율주행택시, 15일부터 서울 상암 누빈다  경향신문서울 상암서 운전석 비운 자율주행택시 달린다…국내 최초  동아일보서울 상암서 운전석 비운 자율주행택시 달린다…세계 3번째  연합뉴스“운전석 텅 빈 택시가 온다”…서울 상암서 자율주행택시 운행  한겨레운전석 비운 자율주행택시 서울서 달린다  파이낸셜뉴스현대차·기아, 서울 무인 자율주행택시 운영…'셔클' 적용  뉴스1서울시, 국내 ",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QnBVYmFyRGlsMlVrU1J4NDViOGI5aW1oNDJMXzlPMzc2RW41c3d1T1JCYzBwYnl0MjR1UDhJZkJtbldCRkNFTlB2YmxnZlE5bS1OZHF0THR2dnQyZURLdTdMUmtUS3dYNW5NVNIBckFVX3lxTE1oZmZRcVBGMVQ3a2JVSlFjZExrUmVMNUYzbFlIVENZV2JIN3hSWTlMT2I1UExUQnhFd0lWbjV0X3VaMVNLOC11TE5YaldSOGFfV1ZaR1NwemJFYWR6NGRfWlJ3aFFQczg4UmluX1VNRG9XQQ?oc=5",
+    "published_at": "2026-12-13T04:40:15+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "‘운전자 없는’ 자율주행택시, 국내 최초로 상암 DMC 달린다",
+    "summary": "‘운전자 없는’ 자율주행택시, 국내 최초로 상암 DMC 달린다  경향신문",
+    "source": "경향신문",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DeExESEgtVFhnYXNJT0xON2R5Z0JibS1MNDJJcGtnLUJDR294X3lHckdXS1J5RWpzdlNxWlZMSURlMGlIVnAxY09hc1RJM0xDZ243Q3pYT1Nldw?oc=5",
+    "published_at": "2026-12-13T02:15:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "운전석 비운 '무인 자율주행택시' 서울 달린다…세계 3번째",
+    "summary": "운전석 비운 '무인 자율주행택시' 서울 달린다…세계 3번째  전자신문",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByTTd1WEpYekZ1dGR2eGdDQkVyVU5YbG5QWHl0ZS1XY2tiTHlfNE9LVG5ENDN0dnJ4TFZjOHBVdU93RzUycTZKb0cxRHJIUQ?oc=5",
+    "published_at": "2026-12-13T02:15:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "운전석 비운 자율주행택시, 15일부터 상암 달린다",
+    "summary": "운전석 비운 자율주행택시, 15일부터 상암 달린다  서울경제",
+    "source": "서울경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQN2VYQkNPV0k4eDBGOXI4Q2l3U3J4V1Vvenk2cDB3NXBieVlMQmx4WUV2N1ZlRmlBU01wQXQ2OFFPSXhhUUpqT3dvSFJHajlEbHfSAVNBVV95cUxNUVFZdUhBMUFETG5FR09fOUxNLWRfOGtYLUJiNlhneG1PUDczbGtXRVl5Y2tITzlSQ0RsaXBWNk00SkFkUTU1UUNOSXQ1LXdsMXNyRQ?oc=5",
+    "published_at": "2026-12-13T02:15:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "서울 상암서 무인 ’자율주행택시’ 운행…세계 3번째",
+    "summary": "서울 상암서 무인 ’자율주행택시’ 운행…세계 3번째  연합뉴스TV",
+    "source": "연합뉴스TV",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41Wl82MmRfc3Vxck1peVVBNFlaU2FyZTgxbml5YXAxS1JXOElPSGVEVXNFVlA5aG5tQWpNcm56MFBqeFpLTDh0VzdWQzU3VXFJUXFtZ2t4aVluNk9wQi0tdm5nM3VFZXc?oc=5",
+    "published_at": "2026-12-13T05:07:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "서울시, 상암서 국내 최초 '운전석 비운' 무인 자율주행택시 운행",
+    "summary": "서울시, 상암서 국내 최초 '운전석 비운' 무인 자율주행택시 운행  파이낸셜신문",
+    "source": "파이낸셜신문",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9idEZhRGk2QjhWWGtmN2Vna05CSDdsQ1ZhdUhEV3JZWWJLcmVNdUptR25HeEp3d1JCazhyQmNqNzJ6TG1sRVpLZEVHbjRlQ1dVWXJmVG15VG1sdzhTMDg0Z1V0OHluakt6Unpv?oc=5",
+    "published_at": "2026-12-13T09:56:50+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "국내 최초 '운전석 비운 자율주행택시' 상암서 운행…무인 자율주행 시대 성큼",
+    "summary": "국내 최초 '운전석 비운 자율주행택시' 상암서 운행…무인 자율주행 시대 성큼  저스트 이코노믹스",
+    "source": "저스트 이코노믹스",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aSkhSUFBrU0pjTjd4Z2xPSGxHX2hiZnZnVkxHYUZrSXRrS3Rya01hb2xaVkhLOHg1UGZKSkRmT1JOU0R6R1pSWmYxcDBLaWlMVU4yakowZlVfQzZKbTJB?oc=5",
+    "published_at": "2026-12-13T11:33:09+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차 '셔클' 앱으로 서울시 자율주행 택시 부른다 |",
+    "summary": "현대차 '셔클' 앱으로 서울시 자율주행 택시 부른다 |  연합인포맥스",
+    "source": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIX3JPSy0wRGRNa3VFa0RQZ2lxclFQRzlnRUN0NWRheUNRbnpVMUNiaG1EekktT01zandQVzZIRjFnSmRQVWpfR3Zsa1RxOC1BM0NSVUZHRUZLLWwxZDF0bm1yYzgtNkpSTnp4Vmg0TE02TGhB?oc=5",
+    "published_at": "2026-12-13T03:59:08+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차·기아 '셔클', 상암 레벨4 자율주행택시 통합 운영 맡는다",
+    "summary": "현대차·기아 '셔클', 상암 레벨4 자율주행택시 통합 운영 맡는다  워크투데이",
+    "source": "워크투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2LVJ2eENuUmlNejMtaHItWEN3NWw4OXozdk1lZzNjbldLbzdGQmwyY2t2NXpKdEhrMlRlWHAzcVNWUDlyeFVYd2ZQZmNEb1VJMXRhMFBZNXNNZDZPaTRuMFBHQXlNbHNMNDRNZQ?oc=5",
+    "published_at": "2026-12-13T02:38:37+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "서울 상암서 자율주행택시 달린다…현대차·기아 `셔클`로 호출",
+    "summary": "서울 상암서 자율주행택시 달린다…현대차·기아 `셔클`로 호출  디지털데일리",
+    "source": "디지털데일리",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ubnRRYk1uclh0M2dCSTI4TW9VMDJ4ZWRsX0R1ei1GVXc3STZsWkZESTlTZjZLZ1I4MWh6NUQzb3MxZ2Vic2FEcjBDSXZxWXZadHo4OGx3MUNoaHQ2emJoNzZRZ3A?oc=5",
+    "published_at": "2026-12-13T03:37:54+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "운전석 비운 자율주행택시 15일부터 상암서 운행...국내 최초 · 세계 세번째",
+    "summary": "운전석 비운 자율주행택시 15일부터 상암서 운행...국내 최초 · 세계 세번째  BBS",
+    "source": "BBS",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HaUpOUXhMN1lQcVczRlRLeGlqSV8wblhHeHdfX1ZsNVdGWXRqUmQ1UTgzZU8wLTNBWGhMbnlrRXYyTlpVcDFRTzFIMF9aclFXVnI4SXdXcVNHS2dkN0xIX2FQc0NsOHAwS0dj?oc=5",
+    "published_at": "2026-12-13T06:32:03+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "‘운전석 비운 자율주행택시’ 내일 서울 상암서 첫 운행",
+    "summary": "‘운전석 비운 자율주행택시’ 내일 서울 상암서 첫 운행  국민일보",
+    "source": "국민일보",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZdkFBaWVMRFV4cTI5Rmd0aW5xVEQxUnRYWHBNTTZyc0NIZnFXQ0lMdzdJQlNVQVdoWGdsSUtwcUNqZGRONmJ0d0dLUjlnVzJkYlZ4amtEelM?oc=5",
+    "published_at": "2026-12-13T10:16:38+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "상암 자율주행택시, 현대차·기아 ‘셔클’로 호출",
+    "summary": "상암 자율주행택시, 현대차·기아 ‘셔클’로 호출  대한경제",
+    "source": "대한경제",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLd0w1MUZjeVlHTmE0bVA0SVNoakh5LU1YcDRkdjVoSkJyRmFoOVJ2aEpJSGN1TVBQSjBLUlcxYl9UZk5OaXlwYThhaVJwMlg1ZEtOcjF4TTNTRHB4SkhsWkV6aHVyd09DVXFtVlFiSUZhZU91?oc=5",
+    "published_at": "2026-12-13T07:47:03+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "\"운전석 텅 빈 택시 달린다\"…서울서 첫 무인 자율주행택시 운행",
+    "summary": "\"운전석 텅 빈 택시 달린다\"…서울서 첫 무인 자율주행택시 운행  머니투데이",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QekZEYzZvdFlYR3l6eHhLVU5uVXpGZE5ldzZ5dTZXZzg3Q2ptR1VBODFUQ2lGRzBrT2FCM29OYmdmalA3Y1Z0ZC1tQm1WMmdlSk0xNk5DMkFvZURrbEF4YkVONjJTWlBieWfSAW9BVV95cUxQV0FGU1BZQnZ1ZE10ZjZiSC1jOFFyOVBiNkZLU29WMkRTdUhKN3ZTNkRuaTdUSTNVc0JXM2xZemxzNDI3OE1WVnpXaGlKc0VXeWRZMm1Md0t5TE8yZ0c0eE1abjBHb2V2cTFaTW8ybEk?oc=5",
+    "published_at": "2026-12-13T02:15:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차·기아, 서울시 상암 무인 자율주행택시에 '셔클' 플랫폼 적용",
+    "summary": "현대차·기아, 서울시 상암 무인 자율주행택시에 '셔클' 플랫폼 적용  파이낸셜신문",
+    "source": "파이낸셜신문",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XRUFldGRQTGc2MVdvUWFWV01idnZtUWtsbDYtblV6em9NZEdFa2c0dXZCeEJvLUJZQkY2MHMtRW5NM3oteU5fQ3NXWDNIVmQ0U1pONVhkeVFRelZiRlRDcmhoT0xrS1BwaXhj?oc=5",
+    "published_at": "2026-12-13T09:56:46+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "상암동 달리는 완전 자율주행택시, 현대차 ‘셔클’로 호출한다",
+    "summary": "상암동 달리는 완전 자율주행택시, 현대차 ‘셔클’로 호출한다  미주중앙일보",
+    "source": "미주중앙일보",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TZGpRQzJmVlYtX19tRUFtUEQ2SU1DcE1McHFIcFd6OU1qQzdQaXRCQ2dtVG1YMG1pOWFiSXZvNzdLeVU1MFYtTlJsMENmV3J2M29GekZBVVVtcFZCbDRPWmhn?oc=5",
+    "published_at": "2026-12-13T07:01:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "서울시, 상암서 운전석 비운 자율주행택시 운행",
+    "summary": "서울시, 상암서 운전석 비운 자율주행택시 운행  OBS경인TV",
+    "source": "OBS경인TV",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XczU2X1ZsOS1CMTc0bTlPYWZOQVc1UTdCdGc2WkplbnZZNHFDRUxQWGxTZ1JkMFRuRUZhUHF4aVhQU2VoMzJsVWFjakdNQ1E1UFZweWk2bVhiN2thbHJlQ0VqcjI3dDRKbDVZMlRR?oc=5",
+    "published_at": "2026-12-13T05:13:31+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차·기아 ‘셔클’, 상암 무인 자율주행 택시 운영 맡는다",
+    "summary": "현대차·기아 ‘셔클’, 상암 무인 자율주행 택시 운영 맡는다  뉴스토마토",
+    "source": "뉴스토마토",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LOFpiUE1qYU5BNFJZcENiTWN0QS16VmJTb1l3VDgxQVhMcWZTZW5SQzFsMnhtQmZLNTBjanRsaGxOdXVjbVNqNy1NYzlVYm9GamNnZV9LTnZsM2RuMmNHbQ?oc=5",
+    "published_at": "2026-12-13T03:18:05+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차·기아, ‘셔클’ 서울시 무인 자율주행 택시 적용…승객이 호출부터 하차까지",
+    "summary": "현대차·기아, ‘셔클’ 서울시 무인 자율주행 택시 적용…승객이 호출부터 하차까지  https://www.moneystorm.kr/",
+    "source": "https://www.moneystorm.kr/",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJTS04eDYtT0trV1BxMUJXUGNQZW5HWWdkQ3V4VHFxLXBDY2NOTmlpUHZQTlNEa1VpT18zZ3hYaGIwbnk0QVVsTkV4UE9oOFZoTEt5VnptMDk5NHZ4M3RDRmNpYVA3RkNCVmc?oc=5",
+    "published_at": "2026-12-13T03:30:00+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차·기아, 상암 레벨4 자율주행택시에 '셔클' 첫 적용",
+    "summary": "현대차·기아, 상암 레벨4 자율주행택시에 '셔클' 첫 적용  파이낸셜포스트",
+    "source": "파이낸셜포스트",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWN0VXSlh0QUlPVHpoWU0xeFlET0ZqT1pJQTh1dXBPZDFDMzA4SldBYy0zNy1WcEZiRDVXbVpaTlFDM2RLb0tTRmpVZlJhUHpXREh3cGphMHIxZGYzTlctTEFjb3cyQ3FxNXZQbDFmUlRIVkhr?oc=5",
+    "published_at": "2026-12-13T07:00:56+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "서울, 자율주행택시 시대 열다",
+    "summary": "서울, 자율주행택시 시대 열다  미디어시시비비",
+    "source": "미디어시시비비",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zallpOUU0bDFuNlhoSEQ4cGZGN3pPa3FYQ1ZYVFZoLUp2eHllQlZOQS1CSW1aSU9KbEV0M3FuS05TYnQ4VWVxLUptemNBWF9weE1LUlBpaU5nNVlDV0hENW5DNmpuRmd1cGRKTWNHNA?oc=5",
+    "published_at": "2026-12-13T02:29:23+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "서울 상암서 국내 첫 무인 자율주행택시 운행…15일부터 무료 서비스",
+    "summary": "서울 상암서 국내 첫 무인 자율주행택시 운행…15일부터 무료 서비스  한스경제",
+    "source": "한스경제",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fMzFVUmVpQXJ2UXdibWNyWm1pc3dWUEMyMG9adk9OSk1GamJJMzZOa2lGdWxMTUZTZ3JYaFhUaTFkNk5ZVFdvYy1UYncyMnJtMkk1bzBQR000em53NzZfZTFXMmNEMGczbGFTZ9IBb0FVX3lxTFBpSGxCQnVGTmJ3NktUb3hVSW81RngzM3ZYeFFTY0lLYVUzYW8wQy11ZXowMUQxWnVZZjAxXzJLaFlGY3BDTmF0WkwwYkZJaW5VbnF3dmFXb0lDalhqbmp5UkZ2QW1lU0c0WFZZc011dw?oc=5",
+    "published_at": "2026-12-13T04:00:04+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "운전석 비운 자율주행택시, 서울 상암서 달린다… 국내 첫 무인 서비스",
+    "summary": "운전석 비운 자율주행택시, 서울 상암서 달린다… 국내 첫 무인 서비스  어반톡",
+    "source": "어반톡",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lWFJTbDlremVqTXR3RENPS3JqRzViWGdQb0NzUlZKdVd2ejZkYUlFaHhNbFJRNmg3enlGS0VteUk0LVc3Tk1SMWtyWHk5Q1hMeXdSd3ZB?oc=5",
+    "published_at": "2026-12-13T03:52:12+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "서울 상암서 국내 최초 레벨4 '무인 자율주행택시' 15일 운행 개시",
+    "summary": "서울 상암서 국내 최초 레벨4 '무인 자율주행택시' 15일 운행 개시  https://www.2news.co.kr/",
+    "source": "https://www.2news.co.kr/",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PUGN3SDhuS01UR0N1Q0g4VXpjR2pMOWVSdklqeDBEc0JJaWtuUUlnNVp0N0ozUFVxMHpIZjY0WVdBbTBoSjZqR0E4NWRES203OVpyMVI0NkRLdTN3LV9QMWNfTUNSdlJR?oc=5",
+    "published_at": "2026-12-13T07:43:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "서울 상암 자율주행택시, 셔클로 부른다…15일 시작·최대 3인 무료",
+    "summary": "서울 상암 자율주행택시, 셔클로 부른다…15일 시작·최대 3인 무료  제민일보",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JN3ZjbGRLNU41RmFyRm5peWJzTzB1cTZVZkVhRnJQMUdvVm1KZTBQSWcyZzN0MHFwamV4UjRZMFhpTmY1MktVdEFsWTMxNnl0Y2tnUDdhQWZFaWlkdk9qQUQzMHlVX2M?oc=5",
+    "published_at": "2026-12-13T04:58:25+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "‘운전석 비운 자율주행택시’ 마포 상암서 운행한다",
+    "summary": "‘운전석 비운 자율주행택시’ 마포 상암서 운행한다  이데일리",
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYzlGcVpiN0FKYTdneXlzSlZmYTVzb1V1TDRTdDExMk44ME5TeG83MjJiNmFINktwVnFSeFlOSVBxdVdsd3JCOGlRRElWajVKellSRm43VHk1Yi1GbE50V3ZmNXVkSHk2QkZlY3BpR0VuckVTSlUtV3BBaTVmc1E3cA?oc=5",
+    "published_at": "2026-12-13T02:15:02+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차·기아 ‘셔클’, 상암 레벨 4 자율주행택시 플랫폼 적용",
+    "summary": "현대차·기아 ‘셔클’, 상암 레벨 4 자율주행택시 플랫폼 적용  이뉴스투데이",
+    "source": "이뉴스투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MOHZyR01UNy0tSzFQXzNub2NEU1A5T1dhMVhlOElkeEk3bU55VV9QZ1F2aGx6U2tLbWtzaUhLVVJKR0h2dkF6akgwUldKNVVORkdOZGRSaGVrbTk3QnRRR1NmZ3RHUklUWE1jOVVsODjSAXRBVV95cUxOZjVEX2RuUkpveG00V1ZKZ19NcEVwd3BBSzR4clhmQnExbzZQSVlEV2ZFRDI3Mlo2clU2Nk1IUHVSbXhONXgzYUhodkJTVTk4TFJEclRwdG9GZE5VVnMtNm5vSWRtUlpnd0dwZHZDZ2ZNMmU3LQ?oc=5",
+    "published_at": "2026-12-13T09:15:39+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차·기아 '셔클'로 무인택시 부른다…15일 상암서 운행",
+    "summary": "현대차·기아 '셔클'로 무인택시 부른다…15일 상암서 운행  지디넷코리아",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYWGZsX3NJZVVyb0h3YnNlVFJJYy1nNnhrVGVobUFXRHJiSWVvNjRVV0o3T0NBZk9nQ1FidFlKSTRlVTNER1VKX2VxT3hFTGs1bzJ6WDZB?oc=5",
+    "published_at": "2026-12-13T06:47:52+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차·기아, ‘셔클’로 자율주행택시 시장 공략…카카오모빌리티와 경쟁 본격화",
+    "summary": "현대차·기아, ‘셔클’로 자율주행택시 시장 공략…카카오모빌리티와 경쟁 본격화  비즈트리뷴",
+    "source": "비즈트리뷴",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12aDg0d0ZEeEVwUW04MjFVUy1VbXVXd3gxUTBKdHNMSkx1N2lJdVNzQ1FTZHRQY2lBMlJCckRXMWlSRmU5S2lyVVR0SW54YzlyYWJJY3VCQ3VPcm1FTmJ4U3RYbGNwNE4xVGlwczJmWko?oc=5",
+    "published_at": "2026-12-13T11:10:13+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "카카오모빌리티"
+    ]
+  },
+  {
+    "headline": "현대차·기아 AI 모빌리티 플랫폼 ‘셔클’, 운전자 없는 자율주행택시에 적용",
+    "summary": "현대차·기아 AI 모빌리티 플랫폼 ‘셔클’, 운전자 없는 자율주행택시에 적용  서울STV뉴스",
+    "source": "서울STV뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1ZlpodWpsSWJITmEzNVVxbXI4WUVFSVF1eHd1U1U4ZVpuTWxsbVlMWnBLUXFQaVpldy0xLVljamw5WHc1eUMwYWJnWk1iZlktSGlzNUdyMlMyV3pfc2w1d3ViVENKZTg?oc=5",
+    "published_at": "2026-12-13T09:11:57+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "\"운전석에 아무도 없네?\"…서울시, 상암서 무인택시 시대 열였다",
+    "summary": "\"운전석에 아무도 없네?\"…서울시, 상암서 무인택시 시대 열였다  경인방송 뉴스",
+    "source": "경인방송 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95QkVqVXhQWXFOWFdPd0JIZFRGaVhYdVZYajJVNE9LcU1mRFp0M1RTMUpSMWJtQTJzNW13TGZtMHdsZDBwbS1LRHp3MjhaV3NHUDl0RFJLcVRHczBsSWxUV24tbk4?oc=5",
+    "published_at": "2026-12-13T08:33:44+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차·기아, 셔클 사업 영역 레벨 4 자율주행택시로 확대",
+    "summary": "현대차·기아, 셔클 사업 영역 레벨 4 자율주행택시로 확대  글로벌경제신문",
+    "source": "글로벌경제신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vTWg3LUJnZ2FnRExBUHFwNjhucFotNkpFSVUxcUtHcUpWTXBKS1lzSmNsQk1Jd18zVk1uOUZfcG5HVkdibV9XQ1otVlJ3bmc5c2phU1R0YlpSWXVIS2FXQmpRS2gxOGVBcnpXMdIBcEFVX3lxTE1CSE1Ickgyc3kwMkpHaVBWekRtSEdDakRlYWVJUVpYV1Z6MjdsMzY2ZlBNTmloYmI1blJWcjBxNUZhbjVWWjVpcGJWNEJ3WDY3UjdFTmU0MkozOFRWRnBhTVJHc2Y0eE5wdEFGZ0k4U1E?oc=5",
+    "published_at": "2026-12-13T07:35:34+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "서울 상암서 레벨4 무인 자율주행택시 '셔클' 운행 시작",
+    "summary": "서울 상암서 레벨4 무인 자율주행택시 '셔클' 운행 시작  브레이크뉴스",
+    "source": "브레이크뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GcU9ROWNBWFBRRWlZVHlVanFVc0JpdVhURnZQZFhzVnQ5N0lBeWkzS2N0T0ZrVlp3aTVGeFFuTHhPQQ?oc=5",
+    "published_at": "2026-12-13T07:02:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "국내 최초 '운전석 비운 자율주행택시'…상암서 첫 운행",
+    "summary": "국내 최초 '운전석 비운 자율주행택시'…상암서 첫 운행  뉴시스",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoeUlRWUI5VURzck9OVW4taUFmZTJDeHRvY1lRcHlITHFZLXdjUUZCNXBEOHJydEVUU0pfMUNDVmRHdmg0OHVqbTVpWkNad2pNSUQtYW5UcTdObmZ5NFNnVtIBeEFVX3lxTE56bHAxeG1NbERJVTRtLWhKRzUxbWxoOEdObFduaTczNkNXYlFMUmkxNGVCc0czN21TUlJFMXBYX0VKTV9lLVc5ZzViV3JZdXl0c0R3bWc1bEdNZ0xhRHd3eVRwMC1DUlNGVHpPQ1NfTjd5Q2U2QUM1Mg?oc=5",
+    "published_at": "2026-12-13T02:15:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차·기아, 자율주행 택시 운영 플랫폼 고도화… 셔클로 무인 이동 시대 연다",
+    "summary": "현대차·기아, 자율주행 택시 운영 플랫폼 고도화… 셔클로 무인 이동 시대 연다  Korea IT Times",
+    "source": "Korea IT Times",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVXBpbllSV2ZZMTB3cEpfbjl4cElJQkl5UC11WkRvZDR1bTNYb2RZWkZBcVR1d25rMm9CeXI1NUJCYWxLV3dBQnFIVGxMTWtTYTdVal9yWmRQa05IQU82LWI2OUhIRE5DTlBzTC1CMA?oc=5",
+    "published_at": "2026-12-13T04:57:06+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "국내 첫 택시기사 없는 택시, 서울 상암서 달린다",
+    "summary": "국내 첫 택시기사 없는 택시, 서울 상암서 달린다  한국일보",
+    "source": "한국일보",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BWGQ1WmlMcVlFVmI5dEpEdUViQjBvOGtrd25BY2xtMGdkSTRRWHhFM3RTTVVwcGFFTmhvQWNNZjNVUlREN2hmbFRFSnBYV09hY2laMnpRVlpXQUkwU3MxUGFTQzZUcmMzRVVEeEFrN1Y0VFnSAXNBVV95cUxPQVhkNVppTHFZRVZiOXRKRHVFYkIwbzhra3duQWNsbTBnZEk0UVh4RTN0U01VcHBhRU5ob0FjTWYzVVJURDdoZmxURUpwWFdPYWNpWjJ6UVZaV0FJMFNzMVBhU0M2VHJjM0VVRHhBazdWNFRZ?oc=5",
+    "published_at": "2026-12-13T05:41:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "앱으로 호출부터 하차까지…현대차·기아, 서울시 자율주행택시에 ‘셔클’ 적용",
+    "summary": "앱으로 호출부터 하차까지…현대차·기아, 서울시 자율주행택시에 ‘셔클’ 적용  이투데이",
+    "source": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0a3JvVlJTQzBsY1paRUhEQTFuQ0h2VGtnWlZCbDhERXFwSzcxVFFEdWVjZ1lGRFc1RFVOQXFkMklWNTRYREQ4N0RKVjVGQXBNSU9wdA?oc=5",
+    "published_at": "2026-12-13T03:41:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "무인 자율주행택시 운행 시작...언제 어디서 어떻게 이용하나",
+    "summary": "무인 자율주행택시 운행 시작...언제 어디서 어떻게 이용하나  내외일보",
+    "source": "내외일보",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiS3VYeHgwZWJlZ1JscEhJenlSa3NNSHhJRnVCZkZhNnVhWFo2akxGWmxMQVJLcWM0Q05RajVSZERTb2VvMmNoNzc4QXc3LUFLMmxJNFppYlpXMEk0cHlkNWktM1lzU0VwT1pQS2RnYw?oc=5",
+    "published_at": "2026-12-13T03:31:03+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차·기아 '셔클', 자율주행택시 운영 플랫폼으로 영역 확대",
+    "summary": "현대차·기아 '셔클', 자율주행택시 운영 플랫폼으로 영역 확대  PRESS9",
+    "source": "PRESS9",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpNjRwZVZfUEktZG5rblVmUjhzZG1lblNlWGd4TUc2dkNYSXVBVkZmQk1RTU1TM0dKZnBoN0Q3aGVEelRHTVpJNThwRmpUUEhteUphcDdJbWE2Sl9yY2RTRFFldENRZw?oc=5",
+    "published_at": "2026-12-13T02:35:58+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차·기아, 무인 자율주행택시 운영시장 진출…'셔클' 사업 확대",
+    "summary": "현대차·기아, 무인 자율주행택시 운영시장 진출…'셔클' 사업 확대  파이낸셜뉴스",
+    "source": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xbXZLUDVoWF95c2dqWWs0NU15UkozQXlKc09IUEYtanFaRnd5NnFQcnNvelJvZlBlWlhZOW1oOHJHLVhyaTZMYkI1SmtCVERFVFJXNHEyb3RoZw?oc=5",
+    "published_at": "2026-12-13T02:28:24+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
     "headline": "자율주행, 미국·중국은 무인택시 달리는데 한국은 왜 뒤처졌나",
     "summary": "자율주행, 미국·중국은 무인택시 달리는데 한국은 왜 뒤처졌나  톱스타뉴스",
     "source": "톱스타뉴스",

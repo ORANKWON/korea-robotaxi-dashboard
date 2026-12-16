@@ -1,5 +1,335 @@
 [
   {
+    "headline": "운전석 텅 빈 자율주행 택시 첫선...세계 3번째",
+    "summary": "운전석 텅 빈 자율주행 택시 첫선...세계 3번째  YTN 사이언스운전석 비운 채 상암동 달렸다···국내 첫 ‘레벨4 자율주행택시’ 타보니  경향신문운전자 없는 첫 자율주행택시…차선 변경도, 돌발상황도 '척척'  연합뉴스‘운전석’ 비운 첫 자율주행 택시 도로 달린다  KBS 뉴스서울 자율주행 택시도 달린다…상암에서 딱 1대  SBS 뉴스운전석 비운 채 비보호 좌회전 척척…상암 레벨4 자율주행택시 타보니  전자신문신호위반 차량 피하고 보행자 기다려…'레벌 4 자율주행택시' 타보니  머니투데이운전자 없는 ‘자율주행택시’  문화일보운전자",
+    "source": "YTN 사이언스",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeTEwd2huY3ctSHQxUDdIclhTNWRjOE1MRTZaZzFuQVZ3QUczeGNJc0VOVFM2bkdVblY4bTFSbjJHd21RVUk2Q3FBaks0N2ViUUtFWXV5Q2JCOFROYjhFcmVaUXN0ZmVnZXo2aFpnN2hoM0wxeVJiSk1HSUVPRjVPRWxlemlXaXFaMDZfUQ?oc=5",
+    "published_at": "2026-12-16T02:00:37+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "’운전자 없는’ 자율주행 택시 첫 선…돌발상황도 대응 척척",
+    "summary": "’운전자 없는’ 자율주행 택시 첫 선…돌발상황도 대응 척척  연합뉴스TV",
+    "source": "연합뉴스TV",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HNWR6Y0xQbUpJXzczN1pUNnY4M19SMXNMcWd6N2JYLUZ4Q3RJQ25PaFd2Ym1sVkZMN0dhSzNnQzRTNmFKSG5WYWk5anRQdTB5SUhVQUxFQlJBY1o2aFprMVNERXZGdnc?oc=5",
+    "published_at": "2026-12-16T05:35:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "‘운전석’ 비운 첫 자율주행 택시 도로 달린다",
+    "summary": "‘운전석’ 비운 첫 자율주행 택시 도로 달린다  KBS 뉴스",
+    "source": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjYzZ5QmZMbElKeTBTRDJOa0xBZVRuSlo0WWYtbmxjUXVWMzROajJMcnJxYks0SU5rU3hRRVo4NDhzbWpBUFZBZGY2YnlVU2w3NC1Cd2k5WWpRamtienhMOWpwRzVhUQ?oc=5",
+    "published_at": "2026-12-16T10:19:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "‘레벨4’ 자율주행택시",
+    "summary": "‘레벨4’ 자율주행택시",
+    "source": "세계일보",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzNjdSbEI3UUoxOEVobHM2czhaSGo2S01VVXJrNDBhcmVYNkU1d1dLR0h4MGlaTk04ZnJhRnZPOEJvUVBwX0dCdlB0RkJZVC05THNySw?oc=5",
+    "published_at": "2026-12-16T13:35:57+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "레벨4 자율주행택시 국내 첫 시동",
+    "summary": "레벨4 자율주행택시 국내 첫 시동  국제신문",
+    "source": "국제신문",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3FvSU5EMkpCTFU3V0ZzWW4yQjBaLVZsdld6bDFFc3FpQ0xqUS12TjBtX2ZTZ1FhVThxSmZYMHUwM3FiUnRyN2U3SDlQczRRclhvVGFLTDd0emE1ekxkLUVjUjB3RllXVGR4bmIwR2VDRk5HV1liakhnMUpIMjV5ZFNlV1ZIMXUtZld6cGFR?oc=5",
+    "published_at": "2026-12-16T09:57:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "\"오오! 잡혔다 대박\" 국내 최초 '무인택시' 직접 타 봤더니‥",
+    "summary": "\"오오! 잡혔다 대박\" 국내 최초 '무인택시' 직접 타 봤더니‥  MBC 뉴스",
+    "source": "MBC 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00STFfQlBiRVc4eGZ1Z2ZHRlhxT09rclFELWpHTlo5cjFaTEg0Mzl1VmxkV3VSaGFzZUQ4ZUExSkNYcm1yQkt4ZGEwbXhKaGZnTHRuVnFHSWRFRzJtcExVVV9vc3ZlMVZwVE95QlVxT0FNT2pYYnpER09B0gF6QVVfeXFMT2IxNWluYnRBc1NuU0tBYWJpY3UxNkMzeWpkd1lyMjBsbDFqVG1ZelRyVXEwQU5xX3kzZWpud3VKVlNieFJpWF84clZXSWtEQ3hESzY5VFZiLUZWVFhGTFh5WjlKdjUyZE5uelRJMDVnUzFhVHlhVHBHSHc?oc=5",
+    "published_at": "2026-12-16T11:15:50+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "‘운전석 비운’ 자율주행 택시 국내 첫 운행",
+    "summary": "‘운전석 비운’ 자율주행 택시 국내 첫 운행  KBS 뉴스",
+    "source": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CQVBYOGRjTl9iRTJyZFpib1BIQnpBRjZJQ01MR0R5Z3d5ZElSQ09JN0RyT2NaS1BJM1pRbHBkSk1OWmpOdzZsTjRVV25reUE0czZzN0wySVdKTmZVZlp3dWVpOF9WRmdFNE9B?oc=5",
+    "published_at": "2026-12-16T03:24:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "어라? 운전자가 없는데 차가 가네…국내 첫 자율주행택시 타보니",
+    "summary": "어라? 운전자가 없는데 차가 가네…국내 첫 자율주행택시 타보니  서울신문",
+    "source": "서울신문",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QdWZzSmRocDRYU0VSZWdiR0ZZbGJOZVdNSk16WHpSNndUNWtGQjlYZFRPRXA5NE9qZnpUVTM2THNiRThERXUyWnIyVXpFd3o2TXBvN2ZybmJEVWdfYjk5OUFneFZTaGlEaE14QTRWcw?oc=5",
+    "published_at": "2026-12-16T07:44:53+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "국내 첫 무인 자율주행 택시…서울 상암서 첫 운행 시작",
+    "summary": "국내 첫 무인 자율주행 택시…서울 상암서 첫 운행 시작  OBS경인TV",
+    "source": "OBS경인TV",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41UjZRZk1yOURCeTV5TnVMbURTb3JabUI3TkpBWmZrSGpkTEdVbm1QaTVvdnZBbUowYkxmdUdsRWVGamo5UW45cldwMW1EcngzZUxjNHZaRFBheTAtcW5uTGIzMjFPaE1OLUUxYV9n?oc=5",
+    "published_at": "2026-12-16T11:10:11+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "서울 상암서 운전석 비운 자율주행택시 달린다…세계 3번째",
+    "summary": "서울 상암서 운전석 비운 자율주행택시 달린다…세계 3번째  연합뉴스",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50eVB5Sk9oRE0wcjAxeDlhMk40YkM0VS1RTExSS2p3NzNKQTZiNmVPWk41THY0ank1SVdvaHlybElDQWxsN21HZTduQURCYTlxMFBXc056U0tqa1nSAWBBVV95cUxQaTJsaEs1MnJ0dERCb19OcGhDSFNONE0zOFV5SDA1RHBEMDFTSG5VMFVHZW5EVWlyZTVmWEFqSU9zUEpvdU1qekpaVTlIeEkwQmNfdHJKMzVfX3N2c2wxa1Y?oc=5",
+    "published_at": "2026-12-13T02:15:03+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "운전대가 저절로 '스르륵'…국내 첫 레벨4 자율주행택시 타보니",
+    "summary": "운전대가 저절로 '스르륵'…국내 첫 레벨4 자율주행택시 타보니  뉴시스",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBa3p2T0lmTVNVODhMM3hHWmhNTjItUklCaUxMS2tXVUpLMFF2c2ZYYTFZdlNacG1ZVndHdWp3cUtNNDhOaVBSWWx1Q20zNFNaMng0bEw5ZXAtc2tDOFkwR9IBeEFVX3lxTFBWNXhNR2JGYnVibDdGVW5tNWlsS25WN0VNTmpjSkdMMlJBWjUyNnlJLUJhYmJyNV94SlF6V1o1LXY3Y3lDV0xncVJjVUNSbHFJS29uN2tsdk1PcWljQ0I5UjlQYlhIWFgtOXVzY1pjUVlFdFFjcDhrNw?oc=5",
+    "published_at": "2026-12-16T07:42:03+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "서울시가 자율주행 택시를 운행하기 시작했습니다.",
+    "summary": "서울시가 자율주행 택시를 운행하기 시작했습니다.  Vietnam.vn",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zVFdBbk5sOXB0bzcwUzNVU3dWc256VXpLV3F0X2ZscTUyM0diSzZYRVFCZ09EYmw2WWZPR2J1dlhHZjFzQ2kwMHlaVE4xLWZheTBRWkEyUXhZTDFzRV91THhCbVA4d1ZDRVBfTw?oc=5",
+    "published_at": "2026-12-16T11:39:03+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "[르포] “운전석 비운 택시가 달린다”⋯ 라이드플럭스 레벨4 자율주행택시 타보니",
+    "summary": "[르포] “운전석 비운 택시가 달린다”⋯ 라이드플럭스 레벨4 자율주행택시 타보니  브릿지경제",
+    "source": "브릿지경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TVThieG00dnVvYXdyX2cxVGlRazAxZHJwelJtYUp4NHBES3ZFU253eFNOeUpxRWY2dzA0Z3VWeFgwdkVjMS1kRm9ZQm9wNU9tbUItVGo4cXN3dw?oc=5",
+    "published_at": "2026-12-16T07:08:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "라이드플럭스 (RideFlux)"
+    ]
+  },
+  {
+    "headline": "서울에 등장한 무인 택시…도심 달려보니",
+    "summary": "서울에 등장한 무인 택시…도심 달려보니  채널A",
+    "source": "채널A",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sX0pfXzhhNXlGaUY5RDJFZVZNby01cGZnNTRuODFTcVJ2bXExYmVWZEd5TmZlSXkxYzYxemJsVzFXM1Jxc0VVREdZXzYzaEJuTWtzZ0tIVERod0RVd0HSAWNBVV95cUxQaWhJdEx5NFZfZ3o2ek92WEJfaVZZNVZ0ajdHMzRDZTcxV2VadHNtaGcyRTdNRHMwbVRJWHlsdHlVa2V1YUo1aHdJLTRhMTRTMWJxVDRoN1NUejd5bGl1LXpHbU0?oc=5",
+    "published_at": "2026-12-16T10:52:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "美웨이모는 4억㎞ 데이터 쌓았는데… 상암동에 갇힌 K자율주행",
+    "summary": "美웨이모는 4억㎞ 데이터 쌓았는데… 상암동에 갇힌 K자율주행  매일경제",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oTmkzQzNucHhPVzktZV9KcEpPLURDdzhzT05mSkN0NEk5YXhXNWJYSDNOQzlVaHc4TmJtWDhrcERmaUxvWkZCaGNNLVFtTkxmTDV5aDJ3?oc=5",
+    "published_at": "2026-12-16T08:39:58+00:00",
+    "tags": [
+      "기업"
+    ]
+  },
+  {
+    "headline": "국내 최초, 운전석 비운 자율주행택시 서울 상암 달린다",
+    "summary": "국내 최초, 운전석 비운 자율주행택시 서울 상암 달린다  cpbc News",
+    "source": "cpbc News",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85YkVMVTExZENMWWVVRlM1OVJUN2p4Vl9veHNobXV6dzJ5LVYtaE9FWG5jMm1PMFJYbHpzUUtsNjNuVEp5NnpURUpPRHlzTTMz?oc=5",
+    "published_at": "2026-12-14T06:21:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "[포토] 국내 최초 운전석 비운 무인 자율주행택시 시범 운행",
+    "summary": "[포토] 국내 최초 운전석 비운 무인 자율주행택시 시범 운행  파이낸스투데이",
+    "source": "파이낸스투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wRi05QUV2blZkQUl2dTFOLXVieHdKTUZCRDJqNy1WeUNfVkx0UDVlUDNwTTc4UDU1RGVub3d6MFdyWTdYT014UzNrUkhMSzZNbVE3VlRaYkpjQlhkYUFJVVpRRlZtLXprTDBaaw?oc=5",
+    "published_at": "2026-12-16T01:26:23+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "라이드플럭스, 국내 최초 '운전석 비운' 자율주행택시 서비스",
+    "summary": "라이드플럭스, 국내 최초 '운전석 비운' 자율주행택시 서비스  머니투데이",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zMjBYeU92MDFxMG4xcWxDU19lYzc2TlM2cWhDMUtYWVFyRzQtRk1uQkJWbFUzTFlnVGNFVWxRV2NXVHVRNzhpV2pSVDlpOHVxUVpFZEhXZDlTakdHeTRhaFJVWFJDRFAxMmfSAW9BVV95cUxOQWJ4bktVa1VLSC1hS1J1SXpMT1pla1JBb0s5ZnNPMlFnMjVWYjJybVp3QVUySGROTlJvemlfQzlWTUYzcXdOcFUyYjVtbHhaa0pPNWx5bE1oT0RlMVk1QXY1VmRzV3YzcDBoS2U5VE0?oc=5",
+    "published_at": "2026-12-14T02:00:00+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "라이드플럭스 (RideFlux)"
+    ]
+  },
+  {
+    "headline": "운전석 비운 자율주행택시 서비스 시연",
+    "summary": "운전석 비운 자율주행택시 서비스 시연  뉴스1",
+    "source": "뉴스1",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6MjRyTnNOdU1fRzQ0S1lMblhvRk45NjViZ3BiLXBCLWtKbnpxNC1IM0pRN3JwSTR3V0FOUWRFdjJnTHBBRHdfajlRUQ?oc=5",
+    "published_at": "2026-12-15T21:00:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "summary": "자동차 전문 견적, 가격비교 NO.1 플랫폼  mauto.danawa.com",
+    "source": "mauto.danawa.com",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHUxR0hoWjZ6ZS05SGZTRlBHaklxSVkxNkFqTTJTckxxcUxhN3lwWVBMZHdsNndaWU5ZU0pYUUN5QXgycjFjcFloeDgtZDNOT2d0Q3o3VUxwV2p5dXhGOVFtdWE3dENsVFZNOWZ3TzFBcWZqRXd2UUpMY3MyM1JwLTlydllwMFFDcUZRd3hnOS1ydExUT3d6eA?oc=5",
+    "published_at": "2026-12-15T11:16:05+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "운전석 비운 채 도심 누빈다…서울 상암동서 국내 첫 레벨4 자율주행택시 운행 개시",
+    "summary": "운전석 비운 채 도심 누빈다…서울 상암동서 국내 첫 레벨4 자율주행택시 운행 개시  와이드경제",
+    "source": "와이드경제",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DbV9KUG1NUEVpc0dlTnJZeEMwcE80aGhtbTZGbFVFUXBkYjNLdjhyNFNQQ3JweFVPQ0wwM1I0dlRmaDlXMEtGMWV3OFRUUkhMRHFRX1Ztcnk5NEFld2tyQTk0c05GS1pHNmJRZg?oc=5",
+    "published_at": "2026-12-16T07:47:47+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차·기아, AI 모빌리티 플랫폼 ‘셔클’ 자율주행택시로 확대",
+    "summary": "현대차·기아, AI 모빌리티 플랫폼 ‘셔클’ 자율주행택시로 확대  에너지플랫폼뉴스",
+    "source": "에너지플랫폼뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lR2tvR0N0RWhreVVyWEJfSzczYmd5ZWtmYmltUndXOGItTkZPVXh3ZlFmemRXNUNDcm5vRXV6ZjdMM3NYbFJXQzcwejhiOHV4OWVzTWxEaXRWQXVsZXlJdkZ0a0dBOGNBaVpXcdIBcEFVX3lxTE1CYnpPckFzLVhfS0pXNXZraWNkc3hkTjJmcTVTcEc2NkhuZ2ptOWpDNVUzNElUZG50OXc4V0RqTGI1MUxLd2JYNWVYUDM3TnhhR01VR29iN0g4elZFYUQzWjlJNmtqbjg5NlJldmZCaFk?oc=5",
+    "published_at": "2026-12-14T01:01:50+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "로봇택시가 한국에 빠르게 확산되고 있다.",
+    "summary": "로봇택시가 한국에 빠르게 확산되고 있다.  Vietnam.vn",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4c0xGaElPWC1kdmtoZ2RKYWliLTZFRW5ZaEhPSFJfTDZqWXpwTk1NUW5JVEd5YUd3SlZGRG40OEtKaEM3bFc2R281T2ZWQ2dTSVFJbUZBWUNPYnp5OHhVVWoyTU9MLVlCUHc?oc=5",
+    "published_at": "2026-12-12T08:00:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "[로보택시 공습, 흔들리는 안방] 韓 로보택시 19대 뿐…해외기술 종속 우려↑",
+    "summary": "[로보택시 공습, 흔들리는 안방] 韓 로보택시 19대 뿐…해외기술 종속 우려↑  블로그",
+    "source": "블로그",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5bWRtenhfQ25tOS1BNWR2VVl2MnExSURZUzQ0THFnUDNDc2ttUlNwdkJ3NU5LZGlPLV9HamFDZmlKd3ZwSzFWN1BNUERabjdvNWxiLXpUSzFpUQ?oc=5",
+    "published_at": "2026-09-27T07:00:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "제조 넘어 호출·배차까지… 현대차 ‘무인 로보택시’ 서울 달린다",
+    "summary": "제조 넘어 호출·배차까지… 현대차 ‘무인 로보택시’ 서울 달린다  서울신문",
+    "source": "서울신문",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yMVNJdF82MWJFY1Away1RUFhUdmg3OFV3cDZvenJ6NlR6RHZ2SzBWZkN2UnFWVFlTQ1JPeWRkMjRTdEMzWG9JNGlFMUJiZ2tTekVpY0FvVzl4UXRPRnc2akdPVVUxc1A3U0NoOUZmdTg2aFRq?oc=5",
+    "published_at": "2026-12-14T02:15:00+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "[Pocus 심층 분석] 상암 무인 자율주행택시 셔클 무료 탑승… 레벨4 로보택시, 안전한가",
+    "summary": "[Pocus 심층 분석] 상암 무인 자율주행택시 셔클 무료 탑승… 레벨4 로보택시, 안전한가  한국IT산업뉴스",
+    "source": "한국IT산업뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GV3pNblBJb3BOanRJS1VWQkVUbjRrdlNOLTVXQzJOM3N1My1sOVBJaFFhNndfY0NTV2FyUW1VYzRKQjFBZk1ickUzc0ZKQQ?oc=5",
+    "published_at": "2026-12-15T15:31:35+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "美·中 로보택시 상용화 속도전…韓 자동차산업 새 먹거리 놓칠라",
+    "summary": "美·中 로보택시 상용화 속도전…韓 자동차산업 새 먹거리 놓칠라  Daum",
+    "source": "Daum",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GZWF0MFZoRkotUUgzM244emg5eVp6VkVHMTdtQmtCSEZLVzJkQ0lCM29rbkVwdkk2RUZwZUlXZnlTQzhscC1OeFhTcw?oc=5",
+    "published_at": "2026-12-06T11:49:04+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "테슬라·웨이모 로보택시 공세에 우버 비상… 월가 투자의견 줄하향",
+    "summary": "테슬라·웨이모 로보택시 공세에 우버 비상… 월가 투자의견 줄하향  Chosunbiz",
+    "source": "Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeXd1VzRmcEZoMGVMRUtpNkgtXzFRYkZDSEZrb2NGMktMME5vVWlOd242dmJjOVZYWktndndRanJ4VmJ6RjlzODd5TXB1QkJIXzRpR3pmOExGMlFxTVBURXgtQmlaNDd6NUhjY0lfT3kyaFd2Z2FHS2ZvbkgxYmx1bUlR0gGWAUFVX3lxTE5aOEtlXzdyWUVQX2VGdWo4bnE4VHM5aEdMQ3p2cHlxckNJY0JIMHpzSzJVV2FLdUJhR0l1cEJPa051M2kwVFBPNk9KaDk2dG1JTDQtQ2h0RklQX0otbXBPZHBCcEI4UmRsdlUzQWxCSE9JVWMtS3NHeThPUGt2MEV1TUN2QUVyR2tzV0h2QTFyVW4teHAtZw?oc=5",
+    "published_at": "2026-12-14T08:55:00+00:00",
+    "tags": [
+      "기업",
+      "해외"
+    ]
+  },
+  {
+    "headline": "[르포] 운전대 잡은 AI, 양보·끼어들기도 '능숙'…中 도로 누비는 로보택시 타보니",
+    "summary": "[르포] 운전대 잡은 AI, 양보·끼어들기도 '능숙'…中 도로 누비는 로보택시 타보니  뉴시스",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUMnYzUmMtZEFPT1FmaEJ3bUc1M1NaeDNVcnNtMjlxRmZBZU5yTEN1QVpfTDFzbTRWZ0x2VE83dlYtenNwblhTc1JJREp1TFZqWm1uWWltbWczMi1DUklZRtIBeEFVX3lxTE0yR2hGRkQwX3pMdVZFOFpBTVRQdHNWdk5ENVFYdnVyZHEzVUNCSWZTcmI2cXNXd0ZLcU4yUS16MUhRai04MjRMZ1dxRktxd2s3Vy1YQ0JESnF1cWd4ZnRiSm96NzlwOTZmb1o3QmRsXzRXQzlwN1lJNg?oc=5",
+    "published_at": "2026-11-29T08:00:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "모셔널, 라스베이거스서 완전 무인 로보택시 상용화",
+    "summary": "모셔널, 라스베이거스서 완전 무인 로보택시 상용화  전남일보|진일보",
+    "source": "전남일보|진일보",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjNjhJcml1WVRBc2owS3duZTYycVFiOUtadmxzYktWVm5HWHdqMGFtM1pMVTlPSmpaU3NGTGNsMkh2WUFIb0czYVdkdlBJWllMUGZEdzU3WEJkd1BVVFYxSms4RFllY0EtRkFONVBDOA?oc=5",
+    "published_at": "2026-12-06T08:00:00+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "국토부, 무인 로보택시 상용화 본격 시동:커넥트 데일리",
+    "summary": "국토부, 무인 로보택시 상용화 본격 시동:커넥트 데일리  커넥트 데일리",
+    "source": "커넥트 데일리",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBmemZzRWwtUjFxQlNGTjFJWDF2bnlmczFSZE5HMkdXM0R5YkNPNFFuWXlnSlpFU19xTC1GY0VsTG95bG9p0gFgQVVfeXFMTU5oRmM3RHFONmVxWHpoVzJCX3NJRm9yVjQzNno4UkZHc29WNzhnU2xUQ2pfQ3NUNVh2Y25nOFNLc3p3QWtfYmxIZHphTENmcmhLY1FPUW1qbHVFcTVNSXhs?oc=5",
+    "published_at": "2026-12-08T08:00:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
     "headline": "운전자 없는 첫 자율주행택시…차선 변경도, 돌발상황도 '척척'",
     "summary": "운전자 없는 첫 자율주행택시…차선 변경도, 돌발상황도 '척척'  연합뉴스운전석 비운 채 상암동 달렸다···국내 첫 ‘레벨4 자율주행택시’ 타보니  경향신문’운전자 없는’ 자율주행 택시 첫 선…돌발상황도 대응 척척  연합뉴스TV운전석 텅 빈 자율주행 택시 첫선...세계 3번째  YTN 사이언스‘운전석 비운’ 자율주행 택시 국내 첫 운행  KBS 뉴스운전석 비운 채 비보호 좌회전 척척…상암 레벨4 자율주행택시 타보니  전자신문신호위반 차량 피하고 보행자 기다려…'레벌 4 자율주행택시' 타보니  머니투데이상암에서 만나는 무인 자율주행택시",
     "source": "연합뉴스",

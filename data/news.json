@@ -1,5 +1,227 @@
 [
   {
+    "headline": "우회전 일시정지-유턴 척척 ‘K무인택시’, 상암동에 1대뿐… 자율주행 갈 길 멀어",
+    "summary": "우회전 일시정지-유턴 척척 ‘K무인택시’, 상암동에 1대뿐… 자율주행 갈 길 멀어  동아일보",
+    "source": "동아일보",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGalBrbkdSV0pCaWNaa21oSTFjamcxa3VFUVg5M2Q2WnN6QTBHTm01VWp2Q1IwcmhaQ1h1UlMxLTBDM0s2NS11NGZUZjhXcUt2QmpJMkhwSGFfSS03V0x5bTZvTUwteVNJRktRRU5mY1V2azF2OXfSAWZBVV95cUxOaGczV2JzaEJpMXZOQzFXWlVqa0VlMWFJT2RPRmNIVm5WV04xaTNwWHltTG9GRklJeDVMbEIxR1hlSDdqLXhoS0czQTQ0RzVwNWhMTlZGZWU4MVdQX2t6MUxPbDZuNlE?oc=5",
+    "published_at": "2026-12-16T19:30:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "운전석 비운 자율주행택시…15일부터 상암 달린다",
+    "summary": "운전석 비운 자율주행택시…15일부터 상암 달린다  한국경제",
+    "source": "한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoRHpWNU0zQjhVQWN0d1pqdjlzdkhOVk5JWTZNVFNrNUgxN2VOOFl2ZHRfQ2FKZUxEdjZ5U3QzdkJWR3pXdUFaYmdIQjM4VWFrc2VvY3kxV1ZwUQ?oc=5",
+    "published_at": "2026-12-13T08:57:28+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "서울 상암동에 뜬 운전자 없는 자율주행택시",
+    "summary": "서울 상암동에 뜬 운전자 없는 자율주행택시  연합뉴스",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rVkFnSTN1UXAxVERTOE9XbnNVX1pRamVlZ2NhakdWbzRLenVHV1lrRGFTZDhzWm5DNFkxdGhldjZJanQ3R0EyNVFJWTdOc2xYNFFoYlpUSjBxckQxMk1PSdIBYEFVX3lxTE1rVkFnSTN1UXAxVERTOE9XbnNVX1pRamVlZ2NhakdWbzRLenVHV1lrRGFTZDhzWm5DNFkxdGhldjZJanQ3R0EyNVFJWTdOc2xYNFFoYlpUSjBxckQxMk1PSQ?oc=5",
+    "published_at": "2026-12-15T21:00:20+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "[단독] 테슬라, 캘리포니아 무인주행 시험 허가 신청…로보택시 확장 가속｜Global Money Club",
+    "summary": "[단독] 테슬라, 캘리포니아 무인주행 시험 허가 신청…로보택시 확장 가속｜Global Money Club  중앙일보",
+    "source": "중앙일보",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zWGZvMzU1R0Y5ZHRPRk5mTFg1TDBHc0lTMHBzNHBvVXI3RnNLY0gtTzV0elQyR3RNbmtEZzlsZXpXSjBWQnNLV3pCamV6eWJJOUtrWHE0MTRwTnM?oc=5",
+    "published_at": "2026-12-16T15:51:14+00:00",
+    "tags": [
+      "정책",
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "로봇 거품 꺼진 현대차…다음 반등 카드는 로보택시?",
+    "summary": "로봇 거품 꺼진 현대차…다음 반등 카드는 로보택시?  한국경제",
+    "source": "한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBadDhOeFNLeHRkbU1oTGFCcDJWajgwbGxtNndfSG5fRTVZYlgtVnlXX0N4YlpreG9tNGpoM3d3R2oyQS1hOHE1Y1FKeWc5UGhTMjBteGt2MW5MUQ?oc=5",
+    "published_at": "2026-12-16T23:20:02+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "\"로보택시 경쟁, 기술→운영 생태계…지금 국내구조 설계해야\"",
+    "summary": "\"로보택시 경쟁, 기술→운영 생태계…지금 국내구조 설계해야\"  연합뉴스 한민족센터",
+    "source": "연합뉴스 한민족센터",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ob29EeXo2eEFyN1gtTWV0OTV4ZFZiQ3RURHZDcy1xaU9iU2FSVVZHVi1sZmdGUEhKcXQxQnBveDlnWHRJcGJMQ1czOFNRVHBsNnRWSVA0ZGVEekpUTmhkdFBUaVpXTjZta1FPVjlPamdQQUJP?oc=5",
+    "published_at": "2026-12-06T00:14:42+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "현대차그룹 모셔널, 美서 완전 무인 로보택시 상용화…자율주행 사업 본궤도",
+    "summary": "현대차그룹 모셔널, 美서 완전 무인 로보택시 상용화…자율주행 사업 본궤도  메가경제",
+    "source": "메가경제",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2bHh1SkU4a0h5UmxzbUNrdTFGX3p6SjNpV1FmMW9Qa0JRNjRmVXZJVlJfSXFONkJQeVVILTFxUmRiSU1ZX0lXanhZTXhqWUJRcHZPdE1OMF9MNXlzQVNBWlFyMjNFcXk3NmNHRm9JZ09pejR10gFyQVVfeXFMTVY5MlNUeXN1U0RGTVlta1hMYk9DMmdaeTVDX044ZUVTOXVZNXFWNWhQeWtJUlEyVnk0NXZHYWZ1TGZPbDJSdXI0cmZJLUYtbmVkeU5CQzdCVWFfemgzV3BOS1ZsMEhiemVBZ1l6YWRWSURR?oc=5",
+    "published_at": "2026-12-04T08:00:00+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대 - 운전석 비운 아이오닉 5 美 무인 로보택시 상용화 시동 > 161만㎞ 달린 모셔널 무인 택시 라스베이거스 도심 출격",
+    "summary": "현대 - 운전석 비운 아이오닉 5 美 무인 로보택시 상용화 시동 > 161만㎞ 달린 모셔널 무인 택시 라스베이거스 도심 출격  데일리머니",
+    "source": "데일리머니",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85SUx5OU80bHZRTF9SYXp4M3FHejMtdzhOS0RRRnFpazFHNFQ0X1Y4UFlXWDFLaGJ6Y0Z0WXFfTXMtRkJSTDF1c1NEQnpoSGxldkg3aHZpSzlEZEJZY0NGcTYzZFVRMm1qc2dkN29uS3E2dw?oc=5",
+    "published_at": "2026-12-07T02:14:47+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "현대차·기아, 자율주행 기술 격차 ‘셔클’ 플랫폼으로 뚫는다…15일 상암서 로보택시 시동",
+    "summary": "현대차·기아, 자율주행 기술 격차 ‘셔클’ 플랫폼으로 뚫는다…15일 상암서 로보택시 시동  마이데일리",
+    "source": "마이데일리",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfTkVKZXU5dzVBOTczWEE3YjkzcW9KUG9FY25HdWZRcTZtb0NaT0xwU2tWVUtZWmNNNHV3cjdVSHZxZE1nY2szYllHWjZFUWstSzJxVHExckpMRERpLWNJSw?oc=5",
+    "published_at": "2026-12-14T06:44:37+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차그룹 모셔널, 美 라스베이거스서 완전 무인 로보택시 서비스 시작",
+    "summary": "현대차그룹 모셔널, 美 라스베이거스서 완전 무인 로보택시 서비스 시작  뉴스통",
+    "source": "뉴스통",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYzV1cGFhWlhiaWNBZTh5X1I5SGEtZk0yQlhiV1RVa2c4SExwVUtxT2c3NGJ3cmxlcTByOXcxVVZGaTlmc3JDVVFWQU9wV2JodE9JMmlmOWU4a19RRExfdl92Nkk1N0E2MEtVamF2OEZocWZSWmRNOVZxNVJURHg2aVo1MFM2NWwyNExaX01SMDlTdXdCZlRkTVlwcFpaRGxEdGlCYlJQbXN1VXFNN2xkWWoxMkZxOHV6a0QzUExBejFUaVE?oc=5",
+    "published_at": "2026-12-14T21:01:23+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "[그래픽] 국내 로보택시 상용화 계획",
+    "summary": "[그래픽] 국내 로보택시 상용화 계획  연합뉴스",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ySGx2eVNPT3RicXNLYmlCX1RzalBtcWFPcnVTMGpiYWhPQnJYdG1NeGJmZkdscXVMWHJEUFBOQ0gtWG5wUk1EbTRZbkJiSFNmYTJWTEt2ZUdNS28?oc=5",
+    "published_at": "2026-10-23T07:00:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "구글 웨이모, 자율주행 택시 유료 운행 2배 증가",
+    "summary": "구글 웨이모, 자율주행 택시 유료 운행 2배 증가  TradingView",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBONlhhN0dIV1JLSVUzemJnTE5mdmVDbmhSSE1ESVFjam5sUk91VmkwZUQ5NXlOdVZubjN3Vy02QWk4Rncxd0xEU2dRLWx5ZDVWMFBnOXpzSHNCdU5PaFlOUENFMDlMMHQ4?oc=5",
+    "published_at": "2026-12-13T20:18:40+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "울산 심야·새벽 교통 공백, 자율주행버스로 메우나",
+    "summary": "울산 심야·새벽 교통 공백, 자율주행버스로 메우나  울산매일",
+    "source": "울산매일",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15elcwMWtheTdSUlBYbi1KTzhyUG9NOHJUWUFlTVBLTVlHa2lpSTAyUjROQXBFMHZKb1g3amw5Z3RXdEJiMFRhSEJZbXRTS0c4OUFBUGV4T3VoZkRJM0JjdXJPTUJjWTBldHc?oc=5",
+    "published_at": "2026-12-16T09:31:57+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "Tesla 개인용 Cybercab을 운행하려면 월간 유료 자율주행 구독이 필요하다",
+    "summary": "Tesla 개인용 Cybercab을 운행하려면 월간 유료 자율주행 구독이 필요하다  Securities.io",
+    "source": "Securities.io",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQk42RnVCWEJERUtDVkM3aFpPNDlfYkFZZDFyeVEzT1FyWGRwcEFPT2djZDJxWFh2M0FCbUlGeGJ4Nmc3UUFuYVJNUWpjM2RIWDMzbTZZMlBrQk1IM1hpZkJ0R3pndU5CN1d2QWUwdU9UOGhPMGI0MUhiSThGUXZuX01OS0VTYkIwWklWcXN6dVFrbFg3bl9JYktpcw?oc=5",
+    "published_at": "2026-11-14T08:00:00+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "신호위반 차량 피하고 보행자 기다려…'레벨 4 자율주행택시' 타보니",
+    "summary": "신호위반 차량 피하고 보행자 기다려…'레벨 4 자율주행택시' 타보니  머니투데이",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PaWZremdCMWF6YUtWQlU1Z2Z6N1FrZzI4aXk2bjR5RFM4SlBKM3ZVbVdlQnlVM2FaZ2NWb1lLRVk1MjJfNmd1UDJiTHRRaUNhUzUzWFhEZzZpeXpIU2FwUldjeW5tUmxhS2fSAW9BVV95cUxQMUluWFBDZ0N2eWd5RVhiRy12SkVNNnpmWEFUYmc3aThOZ0c5Ykh6VTZxNEVBbHZSTVdBTGlsZE9qQVc5NWF2ekpGV25wSVp0eWNSeWpjbU5Ec01nVTFOd0d4clJIYUNWMW5tZnhFLUE?oc=5",
+    "published_at": "2026-12-16T19:21:24+00:00",
+    "tags": [
+      "사고"
+    ]
+  },
+  {
+    "headline": "운전석 비운 채 비보호 좌회전 척척…상암 레벨4 자율주행택시 타보니",
+    "summary": "운전석 비운 채 비보호 좌회전 척척…상암 레벨4 자율주행택시 타보니  전자신문",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BQlFVRHNsYkVFTlVvVHRrbXZnalFuR3NBaWFWTWFIeTVEZXBZbXA0dG5MSXEwWHNQNHY4dGdIMGt4VFYyMWJNbnVXQzkyZw?oc=5",
+    "published_at": "2026-12-16T02:06:49+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "오토노머스에이투지, 레벨4 자율주행 핵심 기능 43개 개발…안전성 평가체계 구축 참여",
+    "summary": "오토노머스에이투지, 레벨4 자율주행 핵심 기능 43개 개발…안전성 평가체계 구축 참여  아시아경제",
+    "source": "아시아경제",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZQVA5emhOd09NczMzZ205SVNKSWVvYXdrQUstVVRoYXExNFZyaTVwSzU1b1BUdDVzeFZqcDBmbjdzSENzN002dDRFcGllS0kydkZkMWw4N2d0Q0tUN2xDQg?oc=5",
+    "published_at": "2026-12-16T23:20:12+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "오토노머스에이투지"
+    ]
+  },
+  {
+    "headline": "운전석 비운 채 상암동 달렸다···국내 첫 ‘레벨4 자율주행택시’ 타보니",
+    "summary": "운전석 비운 채 상암동 달렸다···국내 첫 ‘레벨4 자율주행택시’ 타보니  경향신문",
+    "source": "경향신문",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HaVoxdjZ0Sk9kNTU3eHNaN1NUSFZnN2U4alVpQWl3WlNBbXluR0lrQ1pKV2I2cVpjZGstWTFmUkxQYWxMOW1kdGFCWjFmQmlUVk5QeDBjQWtHZ9IBX0FVX3lxTE56WU9Lbl9ncW8yTVVlQzh2VDFrVXVLQnBZRjduUGhqdHhPanV4VGVyV3VkVVpSQklqY2lkamx0WGg4eTUxU3BhbW1ZaXRzNk9MaVdsUVZ3elhOejBidUVj?oc=5",
+    "published_at": "2026-12-15T21:00:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "오토노머스에이투지, 레벨4 자율주행 기술 고도화…독자 모델 ‘A2Z AI’ 개발",
+    "summary": "오토노머스에이투지, 레벨4 자율주행 기술 고도화…독자 모델 ‘A2Z AI’ 개발  디지털데일리",
+    "source": "디지털데일리",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zTmFIS0trR09ua3c5Y2NQczltSlZpQlVyTHpaekNreU52SmE1SWpKSzdPVHVSQW9iUFhqSjAta3JGQ3BjTERDMEprclVMS0pRUWx3d1lSb3FfaTlpc2NiWmR1VTM?oc=5",
+    "published_at": "2026-12-15T01:05:51+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "오토노머스에이투지"
+    ]
+  },
+  {
     "headline": "운전석 텅 빈 자율주행 택시 첫선...세계 3번째",
     "summary": "운전석 텅 빈 자율주행 택시 첫선...세계 3번째  YTN 사이언스운전석 비운 채 상암동 달렸다···국내 첫 ‘레벨4 자율주행택시’ 타보니  경향신문운전자 없는 첫 자율주행택시…차선 변경도, 돌발상황도 '척척'  연합뉴스‘운전석’ 비운 첫 자율주행 택시 도로 달린다  KBS 뉴스서울 자율주행 택시도 달린다…상암에서 딱 1대  SBS 뉴스운전석 비운 채 비보호 좌회전 척척…상암 레벨4 자율주행택시 타보니  전자신문신호위반 차량 피하고 보행자 기다려…'레벌 4 자율주행택시' 타보니  머니투데이운전자 없는 ‘자율주행택시’  문화일보운전자",
     "source": "YTN 사이언스",

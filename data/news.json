@@ -1,5 +1,380 @@
 [
   {
+    "headline": "운전자 없는 첫 자율주행택시…차선 변경도, 돌발상황도 '척척'",
+    "summary": "운전자 없는 첫 자율주행택시…차선 변경도, 돌발상황도 '척척'  연합뉴스",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdXdiMHZpcmMxUDhfeHhCOUdVVnowNmtBWWkwWGZUS2U3cFFKTmVZRmZ6LXNPZjlFSEc2eVVhMmhZS1c0eERoeWVJVmRyN2h5V3E5UWZxUGNhczdBVTFwM2dhTV9aVzlKRTExaXdzTWxTZlVXRHIyVTQ4VngyRzkwcTlRSQ?oc=5",
+    "published_at": "2026-12-16T03:27:49+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "웨이모, 독일 뮌헨서 매핑 시작... 로보택시 상용화는 2027년 말",
+    "summary": "웨이모, 독일 뮌헨서 매핑 시작... 로보택시 상용화는 2027년 말  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4d1ItYnVTWXhtdlRfRXlhanJNdDI1VDVrMUYxZmNkMlBIek0zTXYwbC1OUFgyanhEYmhadnJ5eEdoTlNDZmgxRTRwUHg?oc=5",
+    "published_at": "2026-12-24T14:33:14+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "[2026결산⑧/모빌리티] 로보택시 시대 활짝...안전성·공급망 승부처로",
+    "summary": "[2026결산⑧/모빌리티] 로보택시 시대 활짝...안전성·공급망 승부처로  디지털투데이",
+    "source": "디지털투데이",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BdUxzM3lSbms4LWpqa0ktOVFadGxEODlNMXB0ajZwSHJaS2RuN1ZXc055YnduMHl6bERRQzlEc25tQ2lXM3k0WmdCOVpjNV9CckoxOGJacXItQTJJUG1tR3RyVjZWR0hlOTJZeUgxaWMxNmc?oc=5",
+    "published_at": "2026-12-24T23:30:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "바이두, 아부다비서 해외 첫 로보택시 상용화",
+    "summary": "바이두, 아부다비서 해외 첫 로보택시 상용화  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OS0laQmJzVkZtbHRHSWUzcmU3V2pVNEpuZkNDX19yLXgtVERwUmkxckxHVHgxM2tLeTItNHJKcTZQTktSTUJBVWcyTUw?oc=5",
+    "published_at": "2026-12-24T14:38:37+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "크로아티아 자그레브, 유럽 최초 로보택시 상용화 거점 부상",
+    "summary": "크로아티아 자그레브, 유럽 최초 로보택시 상용화 거점 부상  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2d1llTDFOR3Q5TzN2ajlpQ1QyMkpCREh3MW9ObmpydHp3NEFrSDhwLVNJakloOWpiVzVXTVg3SjV6MzdxTGluazZLWjgxNVIwYV9aSzl4WGxSOE9Ic1A1cDBR?oc=5",
+    "published_at": "2026-12-24T14:07:56+00:00",
+    "tags": [
+      "사고",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "휴맥스모빌리티-퓨처링크-코나투스, 자율주행 로보택시 상용화 '맞손'",
+    "summary": "휴맥스모빌리티-퓨처링크-코나투스, 자율주행 로보택시 상용화 '맞손'  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3ck5RNk9ta1pBR2d6X3VsMU5ZNmo0M3lncm45MXFjOTZOelJ6TEp1NEVRdWtMVFY0RHV0Tm9COVVoUHNJWFJ6MWV2aWw?oc=5",
+    "published_at": "2026-12-24T11:24:06+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "포니링크"
+    ]
+  },
+  {
+    "headline": "테슬라, 6월 12일 오스틴에서 로보택시 서비스 개시…자율주행 상용화 '첫발'",
+    "summary": "테슬라, 6월 12일 오스틴에서 로보택시 서비스 개시…자율주행 상용화 '첫발'  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXJQcTA2eTlzbzVEaXNJakEtWGZSZjA4V0pFWXM2cjBnYmV4c2VuUGdHRkswUVdlSlhWVzBsV2w4QWZTaXFQZ0FGMEpZeFptTHZVVVlocU01Sy1MMUsxWDk4TUJDLTdMSDVRcnd5R2ZMUXk5anRYRm9rVjlrbU5EZUJrM3lmNXBHLTNJRHN5ZXVBNTg5SktXb1hjOFZDalRfYmlQVnZtblg?oc=5",
+    "published_at": "2026-12-24T12:30:09+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "현대차그룹, 아틀라스와 아이오닉 5 로보택시 티저 공개",
+    "summary": "현대차그룹, 아틀라스와 아이오닉 5 로보택시 티저 공개  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41T3QtRmJidEszVHNMSTJHMU5uYy1WQ0h0ajY2RnNraGNROVZMU2pHWWhoOGJGQzA1OEl3Q2s0MmRudkY1VmU2dnhfSkFjbzY0TmVUWXdFbFNWUk50RU1N?oc=5",
+    "published_at": "2026-12-24T03:42:58+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "지리자동차그룹, 오토 차이나 2026서 로보택시 ‘EVA 캡’ 세계 최초 공개",
+    "summary": "지리자동차그룹, 오토 차이나 2026서 로보택시 ‘EVA 캡’ 세계 최초 공개  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCNzNkZklubWlocEN2NDZ3UlNOQVoxUDB3NlFEcXJmTEdLamJoNEF1dXA3UjUwTnVnVWVFVEI1MkhwcUZ2VnJGaW1jWU9EN2dhNElrQjVzVm44eHFVTTlhaHJB?oc=5",
+    "published_at": "2026-12-24T14:47:37+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "모셔널 로보택시 만난 아틀라스…현대차그룹, 티저 영상 공개",
+    "summary": "모셔널 로보택시 만난 아틀라스…현대차그룹, 티저 영상 공개  서울경제",
+    "source": "서울경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SYlJzaXk3aU1DLVpkOGVBWXlNcVY3LVVkV3kzd3FPM0duTnhFdXkxaE5CWVViYVAxcTRWZWN4aFlOMmhfTk1DY2lLWWZpVzdmLVHSAVNBVV95cUxQcDN4NXlVVGo5ZmFVaFowYzNWdXlGNDBqWWhtbFZuZEtjYjBtUkVBSDNSSkZMeWRscjlRMzhLUDNjdHJSbUllX0lHc0dOd1JsSEY4dw?oc=5",
+    "published_at": "2026-12-23T01:23:30+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "모셔널 (현대차그룹)"
+    ]
+  },
+  {
+    "headline": "사람도 조건도 필요 없는 '레벨 4' 자율주행차 인천 도심 실증 사업 돌입",
+    "summary": "사람도 조건도 필요 없는 '레벨 4' 자율주행차 인천 도심 실증 사업 돌입  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yb2otUWtBUTBOeV9Dd0JIX0hZMDRLWHVuWEhDM0dYcHN3Mmk1QXFJZDM0WTh3alFEaDc5UWdCdDJVYUJMcTVWbHg3LWw4a2pCQmJDSkhBM1kzQW5ORXc?oc=5",
+    "published_at": "2026-12-24T20:20:25+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "아우디·카리아드, 독일 아우토반 '레벨4 자율주행' 실도로 시험 승인",
+    "summary": "아우디·카리아드, 독일 아우토반 '레벨4 자율주행' 실도로 시험 승인  전자신문",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kSFFhRzRvMUhMaUpWQVlibkZSZHFtY1djUkgxV1dIZWZiNTR2bEpBUHVSNUFKX1NQRUlFa1JoWUhBTldqWEN4SDRnakZDQQ?oc=5",
+    "published_at": "2026-12-25T04:05:32+00:00",
+    "tags": [
+      "정책",
+      "해외"
+    ]
+  },
+  {
+    "headline": "볼보, 스웨덴서 레벨4 자율 주행 테스트 실시..‘눈길’",
+    "summary": "볼보, 스웨덴서 레벨4 자율 주행 테스트 실시..‘눈길’  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ed29UQXV2b3h1ZmJvRGU0TFBuLWwzR1hhcWxoR3pkaFU2WmZBeFJ6WElGbm9ibHdjQy02bkFfcW81SEFad2pqWmpvbFItcXNtVlZwTzlyRGJrc3dhcWc?oc=5",
+    "published_at": "2026-12-24T13:51:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "일본 레벨4 주장 자율주행차 자전거와 접촉 사고",
+    "summary": "일본 레벨4 주장 자율주행차 자전거와 접촉 사고  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91NzVfNXk2bXM1dXowRmtqdkg0VVdGNjFjNGNESVlRRFFYYlRBdFNkSzBvZE5Cc0RnaHZRX1F2MmtleWZ2UHJDNjV0NG5DTExmX0Nzejkwd25PclNWU0E?oc=5",
+    "published_at": "2026-12-24T07:12:29+00:00",
+    "tags": [
+      "사고",
+      "해외"
+    ]
+  },
+  {
+    "headline": "유엔 WP29, 자율주행 레벨 4 최초 국제 기준 채택",
+    "summary": "유엔 WP29, 자율주행 레벨 4 최초 국제 기준 채택  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xVzk3cHNWblpfcTlXeC0ta25oaXlSd1VnWVhfLXdWcmNDVDhTM1FxOWt2NkI1MnBkVUdxeklpaU5NNWsxbVYzRV9HNDFCVHB1RXhaUGlLUGQ0eGVQVWVmNW53?oc=5",
+    "published_at": "2026-12-24T08:52:57+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "현대차·기아, 레벨 4 트럭 자율주행 실증 돌입... 내년 엑시언트 공급 MOU",
+    "summary": "현대차·기아, 레벨 4 트럭 자율주행 실증 돌입... 내년 엑시언트 공급 MOU  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zN19RVlNvYTdlaTNBZTdIVWEtWldjcGRFQ3Z4Q21peGpEVVhYdURId0pXaHcwcUd2RHRmSF9MOG9Wd1F2WjBUZXZ2YnA?oc=5",
+    "published_at": "2026-12-23T15:12:10+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차·기아, 서울시와 손잡고 레벨4 자율주행 시내버스 상용화 추진",
+    "summary": "현대차·기아, 서울시와 손잡고 레벨4 자율주행 시내버스 상용화 추진  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVV81VS15YnlHLVl1VzlyRy1MQjI3dnpOMjhyb2dnOW82SkhTZnFSaUV6ZGpoam5uTXQ2MXBCUmhVUjg2Qnp1NmN1QU03ZUhHQ0F4cG45RFpRbFVtZHNCTjRGVUYzNTktZ1hRR2hjOEt0UWZOSHJscmM5VlpoekkxNFBFN0VWSmxWZVNEY0ZrZVJzWk9BTl80T0FnN0t3b0RZNTdUNkpfcDF6OU1kV1FCalAxTkExSm1nbEVHVW5pQ2NULVp2eGViZEkxWkFvdEttMmZiUWZsRXlZY1U?oc=5",
+    "published_at": "2026-12-23T23:28:09+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "안양예술공원에 운전석 없는 셔틀 달린다… 안양시, 레벨4 자율주행 시대 개막",
+    "summary": "안양예술공원에 운전석 없는 셔틀 달린다… 안양시, 레벨4 자율주행 시대 개막  뉴데일리 경기",
+    "source": "뉴데일리 경기",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuRklDSnZFQzk4VF9LZXlya2h0clgzelRrbDBRSWNvQWM0bXBHcWxrbmpQU2V5emJVU2NZLVo1Y2QyRVVmX0NtVUZkSnNIa29aS0FpUzZCNHhBQnp1UnBCWlduTGlYNk8zbnJNRFhKOFF3LW1QQUtJN3JR0gF_QVVfeXFMUG5KT2Mwa2FxbnJacFlfV1BNcmRWLWplZW5kd2hMWWlwZVlXTlB6am41Vm1kSDJUYUNMUS1KeWt4SVIyQUJaYXl3T2lUSElScEdXWXc4dE5TQ1ZnX3R6UUZJbC16WFE4ZW1jMWN6S0l1ZFY0eERlclFPRzk0ZU1GSQ?oc=5",
+    "published_at": "2026-12-24T07:48:24+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "KG 모빌리티, 에이투지와 MOU 체결...레벨3 자율주행 개발 발판 마련",
+    "summary": "KG 모빌리티, 에이투지와 MOU 체결...레벨3 자율주행 개발 발판 마련  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yQ0NNZTlaSlU0TDFTQmIzbHoyQlFrTURvdHktSkZFTmtEWXhiNHAxQ2JzemV3Ry12aXE0OTIyVUVyOG9XUGFoUEd4ajU1OU56Uks2bzdPSHZNZnVKRkE?oc=5",
+    "published_at": "2026-12-23T22:09:57+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "중국, 2040년까지 신에너지차 판매 85%, 레벨 4 자율주행 보편화 목표 제시",
+    "summary": "중국, 2040년까지 신에너지차 판매 85%, 레벨 4 자율주행 보편화 목표 제시  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90U0hRcW1ONDhueG93bENSbjkyVGFxcjdmSVdra3BWRWNVdFByTGttWXRQNjNnOVQ3am1iSVV2WjRSM0pLbDEycG00ek5JVEJ2WDVIZDZ6ZnRMN0c0bkVPUzdR?oc=5",
+    "published_at": "2026-12-24T12:00:51+00:00",
+    "tags": [
+      "해외"
+    ]
+  },
+  {
+    "headline": "미중은 무인택시 달리는데...한국 자율주행 '걸음마'",
+    "summary": "미중은 무인택시 달리는데...한국 자율주행 '걸음마'  YTN",
+    "source": "YTN",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Camh2NzRGbkV2blV4aEFvN19aUVN5X0hVajBlMk03ejBWUGVzNzVFNF9vcWwyYnNBbTJVZ1J0OFdXNTlFbEcwbEF2d0ZQTGVYUTJUUHJPaEhfcWZQcXROdzNvNXY5N2txUV9vdmcxcjRhb0huTkE?oc=5",
+    "published_at": "2026-12-19T21:42:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "안양시, 23일부터 `안양예술공원 노선` 자율 주행 서비스 운행",
+    "summary": "안양시, 23일부터 `안양예술공원 노선` 자율 주행 서비스 운행  경기평화신문",
+    "source": "경기평화신문",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpdDhIUzlQZXVpUmJSazFRaVg2anpsM2g3cHY1RG9IRVNZWXNrT1poZTdwVVYwNlJNWV9hYzBtZndVZWVYOHBIcFdB?oc=5",
+    "published_at": "2026-12-24T01:32:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "안양시, 자율 주행 셔틀 ‘주야로 레벨4’ 운행 시작",
+    "summary": "안양시, 자율 주행 셔틀 ‘주야로 레벨4’ 운행 시작  스포츠서울",
+    "source": "스포츠서울",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vaFJZSEFHbGVjdmt3bUV1c1VDeVBXRjBfb0xBcXNtNzV2VjA1UXlhaG9mQTNxRG5Zal9TbUhKd3UyYS1vdUJ2SWg5R3BrVU9Gbk9tSlFnc1o?oc=5",
+    "published_at": "2026-12-24T01:47:57+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차·기아, 광주에 자율주행 실증차 200대 공급…레벨4 기술 고도화",
+    "summary": "현대차·기아, 광주에 자율주행 실증차 200대 공급…레벨4 기술 고도화  뉴스핌",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DM21HV2o4ZFJLbHkyckdPcmpGaVhjYzVfTVdGUzVnZy05UGJFcGV3Mi1NMUJnbW5VcEJqWFg2dE5NRmxnazFoZVE0ZWczVFNEUmVjcDhZMnNiYjlZ?oc=5",
+    "published_at": "2026-12-17T07:30:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차·기아, 상암 레벨 4 자율주행택시에 ‘셔클’ 플랫폼 적용",
+    "summary": "현대차·기아, 상암 레벨 4 자율주행택시에 ‘셔클’ 플랫폼 적용  BBS불교방송",
+    "source": "BBS불교방송",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xczlxQ3dSTVpwNl9LSF9qQUt6bGZuMm00Y0ZMbnNfby1zOHRublJreUNfWWtRUkU3bHQ1Qm14VDE1S2N0RUJ4NnBEeUxmbElXazNmMlRkVEZlZVhuLW9MSGhYSmZvRDJYVWxF?oc=5",
+    "published_at": "2026-12-13T08:00:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "미국 오로라 이노베이이션, 무인 자율주행트럭 올 해말 시작한다",
+    "summary": "미국 오로라 이노베이이션, 무인 자율주행트럭 올 해말 시작한다  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43TlVLeHNpVndHVmlQZC1JclNsM2lpeFlOWTlaWkZySGpNQkNrSjBIMmE5NlpEMFRwNGZFV2pFQ3lIU3ZJeFhfYVdZLVo0UkpKSHlLbWZ0TTRRWmVEa2c?oc=5",
+    "published_at": "2026-12-24T14:00:45+00:00",
+    "tags": [
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "베이징, 무인 자율주행 버스와 택시 도입 위한 규제 승인",
+    "summary": "베이징, 무인 자율주행 버스와 택시 도입 위한 규제 승인  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aYjlGbzEzeFZqNDlrTnN3Tkh2Q0dlRmZnd054SlI4czZINnozXzB6Zkw1ZzJEZWtLSXo3NVozeWVTMUlHUzktdlJyWUw?oc=5",
+    "published_at": "2026-12-24T08:14:53+00:00",
+    "tags": [
+      "정책",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "테슬라, 로보택시 이어 무인 배송도 시작…자율 배송 주행 영상 공개",
+    "summary": "테슬라, 로보택시 이어 무인 배송도 시작…자율 배송 주행 영상 공개  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1EeGR4eG14MnFxMXBiWE9OaVc0TVhLZVk1RWZLM1VNYlZNLXJiS0d4V0lfOWkxRE52UWFTcTJNQnBQTFhBaXB3V0FYN2Y?oc=5",
+    "published_at": "2026-12-24T12:12:43+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "위라이드, 프랑스서 레벨4 무인 자율주행 허가… 5개국 운행 승인",
+    "summary": "위라이드, 프랑스서 레벨4 무인 자율주행 허가… 5개국 운행 승인  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85LXpzcUZXT1V2cGhybW5rMVBFSldQLUFuT0oybnVHZWI1YWhadmtHWkw1ZG1SUmZPeVlUanJacVQ4Y3RLc1UxaFFMUHI?oc=5",
+    "published_at": "2026-12-24T04:54:49+00:00",
+    "tags": [
+      "정책",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "바이두 아폴로 고, 두바이 최초 완전 무인 자율주행 시험 허가 획득",
+    "summary": "바이두 아폴로 고, 두바이 최초 완전 무인 자율주행 시험 허가 획득  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KVXVXSThCQk0yMWZkVXhEYmhrOGdsMzZqcjJ6YUI2NDFoam5VWHJERUlRVktab1VNejNkXzdwN2xUbGlXSjJpTGF2ZXI?oc=5",
+    "published_at": "2026-12-23T20:57:43+00:00",
+    "tags": [
+      "정책",
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "웨이모, 런던 자율주행 운영 본격화… 연내 완전 무인 서비스 승인 목표",
+    "summary": "웨이모, 런던 자율주행 운영 본격화… 연내 완전 무인 서비스 승인 목표  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mNzRTaU5BVkFmbWVNT2xyTGNjdVdwYkZ4bEM4Y0hsbEhhZFJFVXdBNXl5dmEyMGcwbzM2dlhWMWsyb1V4S2FTX3dPR3k?oc=5",
+    "published_at": "2026-12-24T07:36:12+00:00",
+    "tags": [
+      "정책",
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "무인차 개인 소유 시대 거론…국내는 내년 실증차 3000대 투입 추진",
+    "summary": "무인차 개인 소유 시대 거론…국내는 내년 실증차 3000대 투입 추진  한국AI부동산신문",
+    "source": "한국AI부동산신문",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zZVlLU1VaMWI1bTZ1bEhZYzlVNmF1LTZrSmN1Q0EyYmtJYkQ4Sk9xQ1RBaUVGOUpvNEhyZ2hONHRhX1NvT1hXNkdPNHU?oc=5",
+    "published_at": "2026-12-25T00:08:03+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "무인 자율택시 꿈 실현한 테슬라, 초기 운행서 다수 결함 포착",
+    "summary": "무인 자율택시 꿈 실현한 테슬라, 초기 운행서 다수 결함 포착  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQN0NxS21YYVBVN1hJTEYycjk0OU56aEpzWENIbmNoZmJDMzg5azN0aUhXNWY3LUZ0bllZQzFlRkQ4RjdZMUl4UEtRWms?oc=5",
+    "published_at": "2026-12-24T04:08:37+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
     "headline": "“꽤 능숙하게 잘 달려”… 기자가 타본 국내 첫 무인 자율주행택시",
     "summary": "“꽤 능숙하게 잘 달려”… 기자가 타본 국내 첫 무인 자율주행택시  주간동아",
     "source": "주간동아",

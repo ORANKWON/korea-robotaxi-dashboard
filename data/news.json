@@ -1,5 +1,333 @@
 [
   {
+    "headline": "강남 자율주행택시, 호출 앱 3개로 확대",
+    "summary": "강남 자율주행택시, 호출 앱 3개로 확대  매일일보",
+    "source": "매일일보",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56bktmekpHRXQ4ZW92akg2N1pFYl9kTEk0OWx3ZXZ0OVd4S1VCaENMa20zcThyd3dUeHlHa0taWTRydGp3dkh4aFB3T1RIRm53ZlpPaDhNS0hySkNUS1BMSHFFQnM?oc=5",
+    "published_at": "2026-12-27T07:37:21+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "자율주행택시, 부모님도 탈 수 있을까…요금·구간·안전 궁금증 풀이",
+    "summary": "자율주행택시, 부모님도 탈 수 있을까…요금·구간·안전 궁금증 풀이  고령자주택신문",
+    "source": "고령자주택신문",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3VWRiY2kwc2VlMDBwbFRCNjlmeXdCMmpGMlNOV1pocHhqX0ZzQ3ZvWE9lU3loRDZQMEdncTVhWmF4ZFR1eDMyUkhGaVZ2UXZzUWdfb1BGNmVoSjEzcVdmREdJZzhLcVlpbTZKbmM5T1p1dw?oc=5",
+    "published_at": "2026-12-27T12:47:06+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "심야 자율주행택시, 카카오T·티머니GO로도 부른다…28일부터 호출 앱 3개로",
+    "summary": "심야 자율주행택시, 카카오T·티머니GO로도 부른다…28일부터 호출 앱 3개로  고령자주택신문",
+    "source": "고령자주택신문",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQXhvMG9ZdzBMSlpPejdTZEI1QVl3M3EtV3FJWmZOTFV4c3dFazdZRGZYU0FHdGk3Wmd4UE5RM2VWOEtPREIza0I0NGg4SWhyMlAwUDZoX1pMZTVmdmE2YkxfWWppbG5hTFAyaHRMOUFEdw?oc=5",
+    "published_at": "2026-12-27T12:45:13+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "카카오모빌리티"
+    ]
+  },
+  {
+    "headline": "밤 10시 강남서 부르는 자율주행택시…호출 앱 3개로 늘어난다",
+    "summary": "밤 10시 강남서 부르는 자율주행택시…호출 앱 3개로 늘어난다  헤럴드경제",
+    "source": "헤럴드경제",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LS0d6amp3VVplSlpkVGd3SU1QOHp2RzVOUWhRWkFoNUF0V0ozV1Itdk1oOE1YZVZTQTBWNmx1aWpKaUsxaW1pUmtiTWFOakh1LWRjTEFhMA?oc=5",
+    "published_at": "2026-12-27T06:57:33+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "서울 심야 자율주행택시 호출 앱 3개로 확대…셔클·카카오T·티머니GO",
+    "summary": "서울 심야 자율주행택시 호출 앱 3개로 확대…셔클·카카오T·티머니GO  국제뉴스",
+    "source": "국제뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VWEU4UHptRTZEVXo5UGJvOW53MFByeHdhb0IwNWMxcWJNSjVTanpJenQyZS11YkdZcmhlMnhNbEFfMjZIdUI0S3Q4bEd4TndNRXhUd0d6S1ctYWR3Z3ZFUG9PSXRNWE1mdE84YkpR?oc=5",
+    "published_at": "2026-12-27T08:07:03+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "카카오모빌리티"
+    ]
+  },
+  {
+    "headline": "에이투지·현대차·개인택시연합회 등 7개 기관, 자율주행 택시 도입 위한 MOU 체결",
+    "summary": "에이투지·현대차·개인택시연합회 등 7개 기관, 자율주행 택시 도입 위한 MOU 체결  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9weVllMmFNZ29JaURoUUo0VTNXdHpKRk92LXRrcXpjSzRKM3ZNX1lsUVNtN19wMl95UXk0V3RlZGhOR3VpZ1FsLTBETnE?oc=5",
+    "published_at": "2026-12-23T17:36:28+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "운전석 비운 ’무인 자율주행택시’ 서울 달린다 [출근길인터뷰]",
+    "summary": "운전석 비운 ’무인 자율주행택시’ 서울 달린다 [출근길인터뷰]  연합뉴스TV",
+    "source": "연합뉴스TV",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TdlU0UWZEdW1KU1g4UVk1ak9nS3pKYUlMYWdjR3VLZDdyZjFNTmVpc3ZhWmlJb29aNVYzbk1NY2twb2tOQlJVQWdheXREMjNTODhlVnJjd0g5TVB0UDdGX3RnSWJpdw?oc=5",
+    "published_at": "2026-12-22T23:01:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "\"실험은 끝났다\"…CES 달구는 로보택시 전쟁, 현대차도 가세",
+    "summary": "\"실험은 끝났다\"…CES 달구는 로보택시 전쟁, 현대차도 가세  이데일리",
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRl84UUZjbmZxVW4zMDB4c0JFcU5SZlFySEdKX1NjM0p5N0Rqb05Tak1kUWNEUF9FeVhHVnY3MFBQV29DNVNUdzNpLUQ3MzFoWU1BMG5OenpLTldNMWkxYTZreFppcGZCS0tlQXYyYXl5Yll1aUtIN2dPWjlwSGE4aQ?oc=5",
+    "published_at": "2026-12-27T05:37:46+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "[우버 韓 재공략]③ 해외선 로보택시 확대…국내선 아직",
+    "summary": "[우버 韓 재공략]③ 해외선 로보택시 확대…국내선 아직  Daum",
+    "source": "Daum",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RS1dxTkZjRTc3cWl6YThfT25yR1JIZWVxWmJxTFN5RkJaNW9OOFM0eTdBb21rUTQ4cjZuS05IRmpLQ2kyQXFnelV5TQ?oc=5",
+    "published_at": "2026-12-22T12:28:43+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "KGM, 레벨4 자율주행 '코란도 이모션' 택시 서비스...선행 개발 고도화 추진",
+    "summary": "KGM, 레벨4 자율주행 '코란도 이모션' 택시 서비스...선행 개발 고도화 추진  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05OFN3djl0enpQZDAxaE81TUVPVXNjN0VnRU1LNHJWTWpoMUI5WlN3c1Z1SXRHa3FUTldYTFdscV84RFpEYTJiZnZMWmNibnhUUXhxMFhqV1pfY3ZocEE?oc=5",
+    "published_at": "2026-12-27T07:49:42+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수",
+    "summary": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수  데일리25",
+    "source": "데일리25",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQzJPT0poLVd1S0FFeEtKRi15VFUxbGRhc3U0NURoN3ppNE52aWUtT0pBVmlRbUJQNldCUTJKV09pZG82TjhBa2xiSExOVzVLOXAzU01BZG5DampKOUZfNGM0SW1EckJpd1pCMkNR?oc=5",
+    "published_at": "2026-12-27T07:38:24+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "누로, 레벨 4 자율주행차 확장…미국 2개 주에서 네트워크 확대",
+    "summary": "누로, 레벨 4 자율주행차 확장…미국 2개 주에서 네트워크 확대  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OZTR1TUEtbUdaYjM2cHV3aHlDMXluUnZsSnd5LVZjWmxnLXNRVG93ZktOS2l4Q0c4c01oRjNHU1czY3JEUTE5VG5lU3oxNnZUWUtTa3d5eG5ORk5mUUE?oc=5",
+    "published_at": "2026-12-27T05:45:22+00:00",
+    "tags": [
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "안양예술공원~서울대 수목원 무인 자율주행 셔틀 무료 운행",
+    "summary": "안양예술공원~서울대 수목원 무인 자율주행 셔틀 무료 운행  아시아투데이",
+    "source": "아시아투데이",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNeFhreUJwcUZISGFCNUVvWFluUFlvNjZTMlU3SEw0d0E5NkpLcGtZYWZ5SWxpaVJPNEE1S2xOR3RrTlNVZERraUJvbmxVbXBIUVZ1MlVsb3pkbjR4RnBaRmhXY2xreUVMMFRsQk1R?oc=5",
+    "published_at": "2026-12-27T05:53:02+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "위라이드·우버, 스페인 최초 레벨 4 자율주행 허가 획득… 마드리드서 로보택시 시범 운행",
+    "summary": "위라이드·우버, 스페인 최초 레벨 4 자율주행 허가 획득… 마드리드서 로보택시 시범 운행  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbi1EM2NTbUtqaXBrcGdNM0hGRVdDcnNNeTlPRHI1ZFh5RUpmTkV3bDFYQ0tEYUtDS1l4NFVSek1MaWZWM1lrd1VmLWt3SENSeGZJcTdWMnJRMm84eU1BdnBJdlVhNkEzQlQ3dnpsSFV4bGZWdUZwNEc1UXlOVk5LRDd5cC1jelF3ZmhrTFVyaW82cEFWT1lHZHZqNG5ic3R0X3VTWDc3T2Jnc2EyMGdXSVVkTVBDVzJ6M1hJSXBQdjBxdEJLZjdNcVdmN3lwQ3lTcHpLZlVSWjVCZw?oc=5",
+    "published_at": "2026-12-24T18:14:14+00:00",
+    "tags": [
+      "정책",
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차·기아, 광주 자율주행 실증차 200대 공급·레벨4 기술 검증",
+    "summary": "현대차·기아, 광주 자율주행 실증차 200대 공급·레벨4 기술 검증  글로벌경제신문",
+    "source": "글로벌경제신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNNjhZazdidlhUMUFGRHk5X0l1d213OUs4aEc0dlBxQUotaWg1SFVUYl9xNVF1cjkyX3g2SXZma3JwRzB3c1p4ZTBWT0RpemtyMDJ6dVJOM0FvZURNOU9TVWRHeU9Uek9QOXdjatIBcEFVX3lxTE44LUQ5OFRKcGRJWGdUU0NwdTc4OWNObG5jTmdzNmxTR3p2ZUlwbDhMNGI0S09DQ3JFSjhkVjY5cDdvYktSbnIyQWJ2WkJ5bWdTcWpkNTBPazlqWmhNMzBIVVM4SWNHZENzT2F6dUJGRnE?oc=5",
+    "published_at": "2026-12-17T08:00:00+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "구글 웨이모, 무인 자율주행 100만 마일 돌파",
+    "summary": "구글 웨이모, 무인 자율주행 100만 마일 돌파  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0d1hsOHlFemUtT1NiWVpoQy0zdUxFOVJtdFFOQ3BQTVNfSVRHRHF1Sk9hc2FTUURyN3hObVNfN0N6Qks4SjFZM3BNTHZzNEs4ZFhqbVRlQU5WaEV0M0E?oc=5",
+    "published_at": "2026-12-26T18:01:51+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "[김정태 칼럼] 누구를 위한 미래인가! 자율주행 시대의 ‘보이지 않는 벽’",
+    "summary": "[김정태 칼럼] 누구를 위한 미래인가! 자율주행 시대의 ‘보이지 않는 벽’  유교신문",
+    "source": "유교신문",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ONjNZaDE5T0s3d3lKWktfdlNpcG85NU5JUzVzSmNxXzFWd2lyUi1tX2dfd3dOZmJxeF9Id3JiSS1hMHNMaUxzNHdIYnpqblBqSUNPQlVmaTRUM3BNWEE?oc=5",
+    "published_at": "2026-12-27T10:58:44+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "서울시, 자율주행택시 호출 앱 3개로 확대… 티머니GO 6개월 무료",
+    "summary": "서울시, 자율주행택시 호출 앱 3개로 확대… 티머니GO 6개월 무료  천지일보",
+    "source": "천지일보",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XUEloZW8xaklCT3U5YkZjd05KdnZENXZRN0JCZkM0ZGZXX1VwTzZPaXR4d3h0cDdidXB5QjdmN0drLTJ2c183RWZGTGg4ZVNYTnUwemdfNkFydEQ0UUNLdmthcWN1cDB5bnc?oc=5",
+    "published_at": "2026-12-27T05:30:30+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "바이두 아폴로 고, 두바이 최초 완전 무인 자율주행 시험 허가 획득",
+    "summary": "바이두 아폴로 고, 두바이 최초 완전 무인 자율주행 시험 허가 획득  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMktZWUktcXducFNMZExQZGtmQU9iSjlEVHdibzloeU0zVGpkaVJNcEFXWE14Vjg4bDJqSUR6d3pMV19xb2ZyeTF6SzA3TW1PWEtmVWZtU0JSTm5zWGpPUGpTUkw3TV9rbjdhU2hfS0J2RGxiOTUxLXIxV1FFVDRoajhB?oc=5",
+    "published_at": "2026-12-26T01:38:38+00:00",
+    "tags": [
+      "정책",
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "운전대 없는 자동차가 집 앞까지 ‘셀프 배송’… 테슬라 사이버캡 첫 인도",
+    "summary": "운전대 없는 자동차가 집 앞까지 ‘셀프 배송’… 테슬라 사이버캡 첫 인도  문화일보",
+    "source": "문화일보",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jd0p6d19XaXBMMU93QXM0bEcySkxONXJQVEYzOFNSWTdmQ21JaWo2aG00amdkc1ZndFJVR1dlanJrcHRaQXlMR3ZjRHN2TDBF?oc=5",
+    "published_at": "2026-12-26T02:23:41+00:00",
+    "tags": [
+      "기업",
+      "해외"
+    ]
+  },
+  {
+    "headline": "테슬라 사이버캡, 첫 민간 고객에 무인 인도…제한 판매 시작",
+    "summary": "테슬라 사이버캡, 첫 민간 고객에 무인 인도…제한 판매 시작  재경일보",
+    "source": "재경일보",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WM3hIYVBJcFhZYlNIWmJlelFmbFBidS1ZZE1WS1c1cnhROVp0QzJ1UFhXcW0xNXRuUFIwZEc5cG1lNWtWNDZGUXdQcw?oc=5",
+    "published_at": "2026-12-27T02:44:00+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "제주도 자율주행 서비스 상용화 날개 단다",
+    "summary": "제주도 자율주행 서비스 상용화 날개 단다  제주매일",
+    "source": "제주매일",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KNUZTQkJuRGdfT1NjYl9hS1lNT0ZwaVRCclFRMEFBTDBxT0xETnpsSWFqbUlYOU5QMjFaSThfYmhsWVJOUW40RmI2TEkxcFk1eURqbkRjVHhzYU1Zc2xtTGEyUDZ6cU9JU2x2bg?oc=5",
+    "published_at": "2026-12-27T06:20:49+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대車 등 제주서 자율주행 기술 실증부터 사업화까지",
+    "summary": "현대車 등 제주서 자율주행 기술 실증부터 사업화까지  삼다일보",
+    "source": "삼다일보",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SVEV6RXN2WjVjQktJckZnUnc2NmthUDZRdHBkb1pYRkhjNnR6N0J1ZzJKbUtjQXhDZGtmSzdCZnRxN0Y1bkpESXQxTVpPSDRScktFSllqTmxreGJxRmQta29rLVM0Q25JbVVsSdIBcEFVX3lxTE83TW5OQ3pXVWhoWjZkZVMyQ1BPYmFpMHQtdFJsODNOT3dlanZPaWNhMlFDTHNSNVg2VEt2azg5aUticXB1c3dUWTd1N2dFc2d6Q0FyLXhlS2FRTmlFazdqdmpySmxtMWFhMFd2R3VQQmY?oc=5",
+    "published_at": "2026-12-27T05:24:52+00:00",
+    "tags": [
+      "기업"
+    ]
+  },
+  {
+    "headline": "제주도 자율주행 상용화 협약",
+    "summary": "제주도 자율주행 상용화 협약  제민일보",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CZmZTSTQzVmpKQUgyTmJxQ0RqTUVuU2NodnRYNm5FVE5WNWhRanBJRFN0QzZQMVgtSTlrV1pnYzdGcmN2azFWWnF1TGJ4X0cwY0JhTG95cDN0VjJVTURwTTBYZ0JwREU?oc=5",
+    "published_at": "2026-12-27T07:07:25+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "파주, GTX-A 연계 자율주행버스 30일 개통",
+    "summary": "파주, GTX-A 연계 자율주행버스 30일 개통  서울경제",
+    "source": "서울경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xUUlIaHpUN2lxQ3ZwR0lBQ1pQOS1EeklrQUFEb0F1Z3FuN0FZUEItVXIwb1pBY2lTRVJqbHB1WmQ4SXd4cklJNVlBaE9ONS1YdUHSAVNBVV95cUxPWVZwUjd2NUtyMnZ0RDhfVlE0RU1ZRkFfX21COUlFNnNockZnYmU1M25Kam0wMlRWZWVJbkhPckZyWXRVYk1RVWNNc3FIdWZjeVhuYw?oc=5",
+    "published_at": "2026-12-27T08:00:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU",
+    "summary": "제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU  JIBS제주방송",
+    "source": "JIBS제주방송",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwUWR1ZV8yT3pzSHZYMGp1UzZ4Q2hjcUdraHJISC02dEJYOWJFNjNpWkF4aDlYUThuZFBGZGJYZDJ1NDVXVmVZTFFfQlVjSGo0SFZjNTRYYmxpTHZ5VWlwaEowbEtyTWZkZE9xY2R6TGVkekU?oc=5",
+    "published_at": "2026-12-26T15:11:15+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "쏘카 (SOCAR)",
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "제주, 자율주행 서비스 실증·사업화에 5개 기업과 협력",
+    "summary": "제주, 자율주행 서비스 실증·사업화에 5개 기업과 협력  미디어이슈",
+    "source": "미디어이슈",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE16MTFFbW1ETkxYMmJQUzVvaDZkM2hLVTRiVWpBS2Z4cmlwdzZnby1nT01ld05CTGRRcFpoMG04SURQSHJ0M284UUhn?oc=5",
+    "published_at": "2026-12-24T09:04:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "수원특례시의회 조인희 의원, 자율주행자동차 시범운행지구 운영 기반 마련",
+    "summary": "수원특례시의회 조인희 의원, 자율주행자동차 시범운행지구 운영 기반 마련  newsq.kr",
+    "source": "newsq.kr",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RdGF3RFpQVUJacGZfZ3pmcGRMeVhMeXRLTDQ0LUtLTXBTckxpcURWYWJzbThreDRFNWtkS0RRYkpLTUMwUzFtN2RaZTZOX0dNbGJxUzZCSWpPZ3hHenhxa1JTejA?oc=5",
+    "published_at": "2026-12-08T05:31:51+00:00",
+    "tags": [
+      "정책",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "summary": "자동차 전문 견적, 가격비교 NO.1 플랫폼  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KVC1YNTNVb1d0OXNhNmJKbEcwZXRKazd2X1JKaVQ4bmNPVE1wTWNaNTg4aXZYd2RPcVVTU2tNb013NHItZFBuQkdJT192QnJobWFQSVJqM2dKZ0M5dkJlVHhTV1VNY0RvdEE5Qg?oc=5",
+    "published_at": "2026-12-22T17:24:37+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
     "headline": "'강남 심야 자율주행택시' 28일부터 셔클와 티머니GO로도 호출",
     "summary": "'강남 심야 자율주행택시' 28일부터 셔클와 티머니GO로도 호출  연합뉴스서울서 카카오T·티머니GO로 심야 자율주행택시 부른다  파이낸셜뉴스강남 심야 자율주행택시, 내일부터 ‘셔클’·‘티머니GO’로도 호출  KBS 뉴스강남 자율주행택시, 셔클·카카오T·티머니GO로도 부른다···무료 탑승 혜택도  경향신문서울 자율주행택시, 카카오T·티머니GO서도 호출…무료 탑승 혜택도  서울경제서울시, 자율주행택시 호출 플랫폼 확대… 원하는 앱으로  아시아경제현대차·카카오·티머니, 심야 자율주행택시 호출 '3파전'  더팩트“꽤 능숙하게 잘 달려”… ",
     "source": "연합뉴스",

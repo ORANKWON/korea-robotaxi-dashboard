@@ -1,5 +1,356 @@
 [
   {
+    "headline": "웨이모 로보택시 '한국보다 일본 먼저 상륙' 2027년 도쿄서 상용 운행 시작",
+    "summary": "웨이모 로보택시 '한국보다 일본 먼저 상륙' 2027년 도쿄서 상용 운행 시작  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmFlQ18wT2djUGtVd3NWM3N5ZzB5My1SaUxTelkxYUtyTWJ6MVF6Y0MzeU9odnZMX1JPQmlOc2FYVUhpWkhTSG4tb1JsM1Zwcjc5MHktUEwzckxLNFBkNDdrRmpZQ2NrTl9KLUVDODNBUFc4MHV6Ukd3X0ZkTDAtS080SkhDcndfTFBab2lpZzdmSU1WVlQzcGVRaGI0WjI0R2cxbFBrVVBGSUd0Y0RsLUEwNzNKNFJjQ0NUYzFn?oc=5",
+    "published_at": "2026-12-29T05:29:43+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "세계는 자율주행 상용화 속도전…한국은 어디쯤 왔나",
+    "summary": "세계는 자율주행 상용화 속도전…한국은 어디쯤 왔나  메트로신문",
+    "source": "메트로신문",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UcEdSdXlKR2psVGpEYk4tMEdNR3JfenlPUWlIWEVLbktseVp4MTE2OEJhV2huc0tJbFNhVjFUYW02TXllMUVvTHBWd3BYbDExNlM5LXhQUUF2bDJqbFNtaQ?oc=5",
+    "published_at": "2026-12-29T06:16:52+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "웨이모, 현대차 아이오닉5 자율주행 시험…중국산 로보택시 대체할까 [오토노머스 크로니클]",
+    "summary": "웨이모, 현대차 아이오닉5 자율주행 시험…중국산 로보택시 대체할까 [오토노머스 크로니클]  대한경제",
+    "source": "대한경제",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kT3owY25fX0tkM19ranNENlRrV3ZjM1dUZHMyMFBfd3V5bm9hdm0yN3N2aGtfWlV0WDdRYmw3NnpXSU5oSDNfZUxBM2hiLXBRZ2tyUjFTTHpmNXdxYzY1OEhQVEdfbG9Mbmc3V3VZRFd6NE0?oc=5",
+    "published_at": "2026-12-27T20:00:11+00:00",
+    "tags": [
+      "기업",
+      "해외"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "엔비디아, 자율주행·로보택시용 AI 모델 알파마요 2 슈퍼 상용화 발표",
+    "summary": "엔비디아, 자율주행·로보택시용 AI 모델 알파마요 2 슈퍼 상용화 발표  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84cWRoTm9qcXlCZVRMTzNaZzNYLWFZc2pJdzhncHBkeW4yR05Qbktnd0hTRy1Dd1JINS1VTEtCbEt1aXMyWlhHZkxnS2ZnUl9ULU54MHpOSWZPZFl5UFE?oc=5",
+    "published_at": "2026-12-28T20:31:27+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "웨이모, 독일 뮌헨서 매핑 시작... 로보택시 상용화는 2027년 말",
+    "summary": "웨이모, 독일 뮌헨서 매핑 시작... 로보택시 상용화는 2027년 말  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RRGpta3dqNXV3ejNGSktwT1lvNGtmRjFDcUhnQXY4dnQ4ZTJEOTBiUWF4dHV0YzBKbkd5MFN6ZEdpc29nY3hxb2lFZExqS3YxbjZOajBaZmp5Und5QUlqbzR3?oc=5",
+    "published_at": "2026-12-28T07:05:11+00:00",
+    "tags": [
+      "기업",
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "우버, 중국 자율주행 기업들과 손잡고 글로벌 로보택시 시장 공략 강화",
+    "summary": "우버, 중국 자율주행 기업들과 손잡고 글로벌 로보택시 시장 공략 강화  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iU0hTT1BCVk9ZNXVNTHhhY1UwWjJWMFFYVk5sQl9PNnRncTZHZzBYM0tMZGJRYkRlR1lFb1cwRWZLS3RFNzdoa0U3NF8wZFA3Q3ZyOVUydEJHRmdSaDZPa1BB?oc=5",
+    "published_at": "2026-12-24T06:41:44+00:00",
+    "tags": [
+      "기업",
+      "해외"
+    ]
+  },
+  {
+    "headline": "우버·위라이드, 스페인 마드리드서 유럽 첫 공동 로보택시 사업 개시",
+    "summary": "우버·위라이드, 스페인 마드리드서 유럽 첫 공동 로보택시 사업 개시  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNZWVQdUw4YWgyS0NNdU9QNEV4dU5SallmaGtXY0IxblA0WEFQQzNrb1g3Rk0wNmc2MVQ5M3JBMmwzWk5RLXlNRm03NkFOa0wxQVlJZjRUVkNTR0RheEg5MzdEOExDcWwxczY1OWZWbVA2dGNscXpyMnV6ZzNyUVNTZkJDbUdyU0xpRHdxZzlSaks0bG1ONi1zdEdzRDFUdnR2bHIwa3QyZXcxSkVpSUUzUktBRnpoRlVuT2Q3Rm1CZjJZZzVDamgwWnpTdUlJbjBFMFFjSnZWRkhhbzNhWUowbzNNcTA1QjFqSzdRQUVvV0xsQnNsTUtGTFlBaXZfcEVaWFFHX2Q4cnN1UW44UzR2SjEyMllsdjBPd2RCbUVMSk9lT1l6UkplM1FaakR1ZGtESklfV1hWdDM0dw?oc=5",
+    "published_at": "2026-12-24T08:00:00+00:00",
+    "tags": [
+      "기업",
+      "해외"
+    ]
+  },
+  {
+    "headline": "새벽 자율주행버스 유료화…강남 자율주행택시는 낮에도 운행",
+    "summary": "새벽 자율주행버스 유료화…강남 자율주행택시는 낮에도 운행  라온신문",
+    "source": "라온신문",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kdDdFY3dRVk1yUDNTNXlWcmpBWDFHakdsSGs1LWo1V0h2UVE4T01kZ2Nfc2gweWoyVXVPaHNoTS1LVWgxRlMyQ1UwdTA2dnVzUVlRbFM5SWVNeEtvU3phVQ?oc=5",
+    "published_at": "2026-01-04T08:00:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대차 '완전자율주행차 더 이상 미래가 아니다' 레벨 4 주행 캠페인 영상 공개",
+    "summary": "현대차 '완전자율주행차 더 이상 미래가 아니다' 레벨 4 주행 캠페인 영상 공개  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kUnhLMUx3OE4wSFE5NmV3UTE3ek9wZ19BRWVaTHJHOG9JalRIaEdDamV1cEpEUEU3Y0RMMGVpR2ZfS29IOW5MWlZBbElWeVdHZ2ZFOXJjU0hUZjVKYUE?oc=5",
+    "published_at": "2026-12-28T19:01:48+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차"
+    ]
+  },
+  {
+    "headline": "현대차·포티투닷, 美서 레벨4 자율주행 공동 개발…승용차부터 트럭까지 적용 추진",
+    "summary": "현대차·포티투닷, 美서 레벨4 자율주행 공동 개발…승용차부터 트럭까지 적용 추진  더퍼블릭",
+    "source": "더퍼블릭",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHeUcwUzh5MEtVNWNlLTlkUzdHWmZ6OWFnSkdzdlA0WFJDWDJ5TDROSk1XOHNTLUgzekJXRkFBUy10M1BPaEVncG9XOEZDVHZsN2c1MldaazBwSUdVZVAwTl9UR2Zac3NUQkhj0gFvQVVfeXFMTkp3TTJnZnBMdndlaDlVSWlyd3NlMHJUcHBGTUFITlJsSWNlZTFSV3VBcnVhSHVLci0zc1RoVjZGRlB6ekU3cU5Da1pkV3p6ZXFnNXZGVmgtWk1vVDV1bzF3OXJyTjNtVkJEeE93RjR3?oc=5",
+    "published_at": "2026-12-29T02:05:42+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "현대자동차",
+      "42dot (포티투닷)"
+    ]
+  },
+  {
+    "headline": "카카오모빌리티, 서울 자율주행 플랫폼 재선정…레벨4 대비한다",
+    "summary": "카카오모빌리티, 서울 자율주행 플랫폼 재선정…레벨4 대비한다  AI타임스",
+    "source": "AI타임스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3RmVRa0hoeU5vaFNSUEk1Zml0UXZURjlScHRFTFNqOVFzY21fQ0tLaFRpZE5TbzRubXB4Y0oyTFpIUUdPbF9PUWlNcGNSVkhyeDhmUzVkVWFfLXg3VjlSTHpXNzNqX0txaEE?oc=5",
+    "published_at": "2026-12-28T04:35:57+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "카카오모빌리티"
+    ]
+  },
+  {
+    "headline": "중국, 첨단 자율주행차 최초 의무적 국가 안전 기준 도입… 레벨3와 레벨4 상용화 박차",
+    "summary": "중국, 첨단 자율주행차 최초 의무적 국가 안전 기준 도입… 레벨3와 레벨4 상용화 박차  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YNHBZeklLd2lic3lhQUdUaVhkY0RJZ0FZSG9qa2dlczNOSVZYZzBEQkFLSWJVeXYwLVFnMHkweGlRMzVWVmc2cjBJSy1tMDZMN0NoYzNGSFdJd2pRM1E?oc=5",
+    "published_at": "2026-12-29T04:16:58+00:00",
+    "tags": [
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "취리히 공항, 유럽 최초 실전 환경 레벨4 무인 자율주행 셔틀 도입",
+    "summary": "취리히 공항, 유럽 최초 실전 환경 레벨4 무인 자율주행 셔틀 도입  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOdnd4alEyWjA5eUdYaXVVMzAwNUsxUGZlMXhRaXhRNjRkdEFTaXYxaDFOd2FpYzhUWGIwTTdwR090Qmc5a1RVQjZYN2FtUV9xa3A1ZVdXRWhHbExZdzRJRmF0WGVhdTVzSURqZFo5TjZPY2o2WFhyYVJTVjVyMGExdld4bkd5ZzVXR3U0UGJpRkRJUFQtM19PQlZseFdyalFNRUpYcW4wVkNlUXI2RGFVOGlIeHNVZ0c4VFd6ZGxzMkJwNFNnQ00tT2Mya1IwQ2V2MDhRZm11QzFGRTdUNzM1cWRSRy1BTi1SdEI3SExDbTZHNjAwNmt2RkFTYjBqMkszalVrWU9uQklaaVVQVFoyaFlwS00wWXNLazl1YlNxUEktRVM3b2pINzlTWW5taXM?oc=5",
+    "published_at": "2026-12-28T21:38:33+00:00",
+    "tags": [
+      "서비스",
+      "해외"
+    ]
+  },
+  {
+    "headline": "레벨4 자율주행 AI 안전기준, 한.미.중.독.일 5개국 논의 본격화",
+    "summary": "레벨4 자율주행 AI 안전기준, 한.미.중.독.일 5개국 논의 본격화  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85dmVoZlFYX1IxR1R2eEJvcnpkTVkyOENOTEZWNzVrVWlHaUl0WUtfNm5TeW1TZjc0MDRtNGxmYzFZdlFETjBWMXJYVXI2V3lqbDlSWjdiTGV3RnJlX2p6VA?oc=5",
+    "published_at": "2026-12-25T08:12:05+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "카카오모빌리티, 플랫폼 경쟁력 앞세워 자율주행 상용화 속도 높인다",
+    "summary": "카카오모빌리티, 플랫폼 경쟁력 앞세워 자율주행 상용화 속도 높인다  위키리크스한국",
+    "source": "위키리크스한국",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05ZVRQY3U5RnZIYnVWUHBheGNVY2oxNjdCV0wzbWVULURELXRjclNPUl94RFVXRXdxSlFVRXp0U1J3ZEMtWmtoWGJIN201dGUwR21hRFd5QjdzaFNmREFzRWdPRWJ4ZllyMHVuaXIyT2M?oc=5",
+    "published_at": "2026-12-29T08:04:00+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "카카오모빌리티"
+    ]
+  },
+  {
+    "headline": "카카오모빌리티, 서울시 자율주행 재선정…‘풀스택’으로 레벨4 정조준",
+    "summary": "카카오모빌리티, 서울시 자율주행 재선정…‘풀스택’으로 레벨4 정조준  CEO스코어데일리",
+    "source": "CEO스코어데일리",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5NzF3T1lFazY4ak9oWG05MmluUUlBVlYwaWJaMXdCYTV3N0NNUDc3OTZ3UEVRWWNETDZtaDk0MVFZT2xwWFVkb0oxWVVVak9mck9iMWs4eWNzRTkzamlJLUNCa3VpNE5u?oc=5",
+    "published_at": "2026-12-28T08:05:42+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "카카오모빌리티"
+    ]
+  },
+  {
+    "headline": "중국 포니에이아이, 싼이 헤비트럭과 레벨4 자율주행트럭 개발한다.",
+    "summary": "중국 포니에이아이, 싼이 헤비트럭과 레벨4 자율주행트럭 개발한다.  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56ZnlwelNFanNjM2xQRjY1WFRhRXJIazFaQ3lGVVFRZUh6U2ZCWVROZzNUbGtyM1VDRFI3MmlWVUs0YzZReEJyckt2aUZrTW5jSnYtQ0NxWE1hWF9ndHc?oc=5",
+    "published_at": "2026-12-28T03:34:24+00:00",
+    "tags": [
+      "해외"
+    ],
+    "companies": [
+      "포니링크"
+    ]
+  },
+  {
+    "headline": "“주차부터 도심·고속도로까지 안전하게”..,볼보·엔비디아, 자율주행 동맹 확대",
+    "summary": "“주차부터 도심·고속도로까지 안전하게”..,볼보·엔비디아, 자율주행 동맹 확대  데일리카",
+    "source": "데일리카",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CaVo0SWNfLTNsaTl3bEhjZjlyb0ZTT0lqc1U3S3V6Y25rN2VZWGlOc095OWZlTHFuSzRXTFBFRVFwUVM4Q29leHVPY1hRU2JuMlRoUzlMQ1ZxYlJMRHdySGtOcXJjSnc0cVd3UVk0TVhqMzdmN3c?oc=5",
+    "published_at": "2026-12-28T22:20:23+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "빈패스트-엔비디아-오토브레인스, 동남아 맞춤형 레벨 4 자율주행 개발",
+    "summary": "빈패스트-엔비디아-오토브레인스, 동남아 맞춤형 레벨 4 자율주행 개발  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVkx6eWlEaG1tTVppemRSUW1OTzMybm9ST3ZvZzJ2bElublRDVk5TbnRyTEZXcDVlOEVwajc5M2pIRkplWmFiX3NoUzdiRGVZV1pMN195VjRJSlBoSENPRTUteVhLWUhEYm94Y00wWEdlVF8tZThydndSd09WNktUSTNlX0ZudWhaY0k1dC1RTGEwVUdLUlpRZktXQ3poQjV6TFRTTmUxVFp4U0hNNnE1UnZ5b0xpaks3T1U4cE9Vem9WUlc5bGU4OEdlemFKMWNDZ2ZhMi1TQXl2ajhza29xTUNrek9oS3V5MHF2QVdFeXBtLVdIanJJdXdaZVgzTk9zcXd4eEpjbGoxU2l5emNWS1Vhekx4MG1WVVN6dElqbFlGeEVNcEYwRU42TEpaZURPRzhtbHNB?oc=5",
+    "published_at": "2026-12-24T08:00:00+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "서울 자율주행택시, 셔클·카카오T·티머니GO로 골라 부른다",
+    "summary": "서울 자율주행택시, 셔클·카카오T·티머니GO로 골라 부른다  산경일보",
+    "source": "산경일보",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sTF9XWU1ZYmgzUG84VFU1U0pQOEZySGNoQlZqRlNHUFlOaXNnS2g3anMzeXRLQUNuZ0l3YjJUWVZoQUpxVGU4M2traWwzOXNNdGlQZl9fSjVYOU4wU2pENnQ5UDIyNjVmZkp3X1d2bkk?oc=5",
+    "published_at": "2026-12-27T06:55:33+00:00",
+    "tags": [
+      "기업"
+    ],
+    "companies": [
+      "카카오모빌리티"
+    ]
+  },
+  {
+    "headline": "중국 자율주행 시대 성큼...도로·물류·광산에 제도 정비까지",
+    "summary": "중국 자율주행 시대 성큼...도로·물류·광산에 제도 정비까지  재외동포신문",
+    "source": "재외동포신문",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNFRmeWxqcGZFWWFvMU4zd3hIQUY1UEJBN1c1eXVIUGpRRzZtemZpanNmYVJWbE1NVmtQajJkY2FlTHFSUElyc1JPV0FlbEZ3dUtwMFFwU1BDUnQxZnJHMnQzeVV0YzNISm1jbQ?oc=5",
+    "published_at": "2026-12-29T09:28:38+00:00",
+    "tags": [
+      "해외"
+    ]
+  },
+  {
+    "headline": "호출 앱 3개로 확대…2028년 무인 자율주행택시 목표",
+    "summary": "호출 앱 3개로 확대…2028년 무인 자율주행택시 목표  데일리팝",
+    "source": "데일리팝",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZVWhra0dFanFsa0lybTZZRUZPd25pdDJmSXM0RzRhcFZDVW00M0hpaVBKV1ZreklweHV2VzM5Q3hXSFRhTHpNS21LTW5iU1lNeFhXWWgyYUZaN0JXUTM2MW5ad3Fhbm1T?oc=5",
+    "published_at": "2026-12-29T05:44:00+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "심야 자율주행택시 호출 앱 3개로 확대…무료 혜택도",
+    "summary": "심야 자율주행택시 호출 앱 3개로 확대…무료 혜택도  서울특별시",
+    "source": "서울특별시",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8td0prNkxzeS1nYVM0WkxUdDVRT0dXdU1RYXR2MTNHZEdETUh0Tko0TGdVYkdMdUhWSXo0UUVKdXctNmx5dXZiUlZjNmZoV3BvZEZ4RXBQNEw?oc=5",
+    "published_at": "2026-12-29T06:55:05+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "AI·자율주행 무인수색차량 Block-I 체계개발 완료…기계화부대 선두서 수색·정찰",
+    "summary": "AI·자율주행 무인수색차량 Block-I 체계개발 완료…기계화부대 선두서 수색·정찰  동아일보",
+    "source": "동아일보",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84VVpqOC13cFFyNmFJVW84MGFiOHJkY0RHbGQwSHlaa2xqNDZBYV9CeTktd2pOTnJqbVRSc2RQYkZtemFILW9MT0NKNzdkSnltVkJrRlJFZm9FS0NteU1hZXk2Rk5mUmpQWjdwUFdjRGhnV1dQcDM5MndUc9IBZkFVX3lxTE1aUUVLeVRFV052V2U1cW5zd1Nwa0hKR1dVWFg3TU1ON2swc1QzMUw5VU0yZjh5OHVDd1lXMUNDODRjZU1fZHpQWkdmdk1UMXE4a2xiV1lYckViOU1TNmlVcVpBUGsyUQ?oc=5",
+    "published_at": "2026-12-29T04:04:25+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "장병 대신 위험한 전장 누빈다…국산 무인수색차량 개발 성공",
+    "summary": "장병 대신 위험한 전장 누빈다…국산 무인수색차량 개발 성공  굿모닝충청",
+    "source": "굿모닝충청",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LemIybXdYX0dYaDZfWVZmV2ktUF9UaDZlYldWZnlVal9XdDJwMWo5SkF0TXljZ2ZSNFRqWHNZQmRrMHNJdUxIa2Mwc0Znak5vd3daNEVmajZvY1VmMlNDNXNtYUJkNklYLUFLejdrQzREQQ?oc=5",
+    "published_at": "2026-12-29T12:36:01+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "[인터뷰] 김시우 TS 자율주행본부장 “자율주행 기술 격차 좁힐 열쇠는 데이터”",
+    "summary": "[인터뷰] 김시우 TS 자율주행본부장 “자율주행 기술 격차 좁힐 열쇠는 데이터”  부산일보",
+    "source": "부산일보",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GWllCYVpvZnZBRGNERkJaMzdPWkNYbmVqMm9QLXd3V2U4bnhpbldON3ZFRDNXLUpWeEZuS1VlUUJYZEUxX2VSa0xkYzR5WFJGejRhU3Y4QkhDc2xxNDBkd2QweDdieDFlUGJneGtjMFpObGtJ?oc=5",
+    "published_at": "2026-12-29T08:55:53+00:00",
+    "tags": [
+      "일반"
+    ]
+  },
+  {
+    "headline": "국토부, 자율주행 실증 전국 확대… 무인 교통서비스 본격 추진",
+    "summary": "국토부, 자율주행 실증 전국 확대… 무인 교통서비스 본격 추진  국토일보",
+    "source": "국토일보",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0NTEtT3pubVFRYWc0SmVyWDVVeFBjMnJlRXBOOHMwYjd6T09Qd3hpOFFtaWVZby13N2pVY0JpekhuUm5MWU9sR0dyeVl6WHFOeHB4MVZDaXFXS1EzUUR1QVNIcw?oc=5",
+    "published_at": "2026-12-28T13:07:09+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
+    "headline": "현대모비스, 로보택시 등 무인 모빌리티 시장 겨냥한 자율주행 원격지원 솔루션 개발",
+    "summary": "현대모비스, 로보택시 등 무인 모빌리티 시장 겨냥한 자율주행 원격지원 솔루션 개발  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fZ0hQd29mLVRVX1NVei1QWVVWOUVzeUt6d29XMkhsTExhNHhNa3RkN3F4VW9Vdm40U3FZMWZFZlh1YVNpNE9ZQXpzNVZFVjJEZExPM2hTd0xiR29UZGc?oc=5",
+    "published_at": "2026-12-27T05:51:12+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ]
+  },
+  {
+    "headline": "카카오모빌리티, 서울 자율주행 사업 연장…무인 기술 고도화",
+    "summary": "카카오모빌리티, 서울 자율주행 사업 연장…무인 기술 고도화  인사이트코리아",
+    "source": "인사이트코리아",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1Qm1lUzlCMFBKMTJMN2lIQWg0d0Y1dVlXSktxRWxoUjk4V0JSbzhmc0FRWFc2bk9GNDMtcTZrS1pJZXhZQ2hIMWhWOElnZmN1SFg5RWRwdXc5NHVsZ0ZOTTlyX3I3dGRSX2xaSDI2MDN0M3fSAXdBVV95cUxQSE83Q08yaG1tUTBWMGZHX1NsbHA1dHBacTBrX3hEZjRNQnZNbzNQdHluWVFpT3I1ZXlKRFBKRmp1bWFfMUp4UG15VkExQ0Fxb2UzSFpSc2xfOFJmVk5JNzF3ZTJKZkFrRU5xbnAyMGtqanVCZ19wYw?oc=5",
+    "published_at": "2026-12-28T09:34:21+00:00",
+    "tags": [
+      "기업",
+      "서비스"
+    ],
+    "companies": [
+      "카카오모빌리티"
+    ]
+  },
+  {
+    "headline": "테슬라 '사이버캡' 일본 진출 청신호, 운전석 없는 車 안전기준 개정",
+    "summary": "테슬라 '사이버캡' 일본 진출 청신호, 운전석 없는 車 안전기준 개정  다나와 자동차",
+    "source": "다나와 자동차",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HZFB5Mnc2aXlNR1N3Rk1ONlp4U1k0UDRGX3RYVk5YVFQ2WHpnR3o3c2R5LUJQVlpZTjdMZlZBQ0I5RUtKRV9YbmRSM0k?oc=5",
+    "published_at": "2026-12-29T06:43:30+00:00",
+    "tags": [
+      "기업",
+      "해외"
+    ]
+  },
+  {
+    "headline": "'기갑 정찰 공식 전환 예고' 무인수색차량, 원격·자율주행 정찰 기술 확보",
+    "summary": "'기갑 정찰 공식 전환 예고' 무인수색차량, 원격·자율주행 정찰 기술 확보  파이낸셜뉴스",
+    "source": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vUHhvSURjbjUtTEkzM0VQZDZGbFk1clRfSWdIWWNheHpQVi1NdDJxXzZpakJMOHBsSnV1RkstUzZiLVJlN055ankxVjdXcXNfbUhYX1RlOTBGUQ?oc=5",
+    "published_at": "2026-12-29T00:38:59+00:00",
+    "tags": [
+      "서비스"
+    ]
+  },
+  {
     "headline": "카카오T 텃밭 흔드는 티머니GO·셔클…강남 심야 자율주행택시 '3파전'",
     "summary": "카카오T 텃밭 흔드는 티머니GO·셔클…강남 심야 자율주행택시 '3파전'  Daum\"택시비 0원\"… 서울 강남 자율주행 택시 6개월간 무제한 무료  조선일보카카오T로 부르는 자율주행 택시⋯카카오모빌리티, 서울 자율주행 플랫폼 사업 재선정  아이뉴스24티머니모빌리티, 티머니GO서 서울 자율주행택시 호출 서비스 개시  로이슈'강남 심야 자율주행택시' 28일부터 셔클와 티머니GO로도 호출  연합뉴스서울 심야 자율주행 택시, 티머니GO·셔클로도 부른다…호출 앱 3개로 확대  동아일보카카오모빌리티, 서울 자율주행 택시 호출 이어간다…\"무인화 ",
     "source": "Daum",
